@@ -2,7 +2,7 @@
 
 Taste, layout, type, colour, design systems, critique and studying great sites.
 
-52 skills here and 6 linked to their source, from 18 projects. [All categories](../CATALOG.md)
+56 skills here and 6 linked to their source, from 19 projects. [All categories](../CATALOG.md)
 
 **To install a skill**, open it, copy the address from your browser and run `npx skills add <that address> -g -a claude-code`. More ways in [How to install](../README.md#install-a-skill). Skills marked ↗ live in their own repos: install them from there.
 
@@ -74,6 +74,19 @@ An AI skill that provides design intelligence for building professional UI/UX ac
 | [slides](../skills/design-skills/ui-ux-pro-max-skill/slides/) | Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies. |
 | [ui-styling](../skills/design-skills/ui-ux-pro-max-skill/ui-styling/) | Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual… |
 | [ui-ux-pro-max](../skills/design-skills/ui-ux-pro-max-skill/ui-ux-pro-max/) | UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components… |
+
+## mobbin-skills
+
+[mobbin/skills](https://github.com/mobbin/skills) · MIT · ★ 88 · 4 here
+
+Official Mobbin skills for designing and building UI with Mobbin, the industry standard in UI & UX design references for mobile apps, web apps, and websites
+
+| Skill | What it does |
+|---|---|
+| [best-practices](../skills/design-skills/mobbin-skills/best-practices/) | Tells your agent what Mobbin can and can't do and how the Mobbin skills work together, so it picks the right one or says when Mobbin isn't the right tool. Read it first… |
+| [plain-writing](../skills/design-skills/mobbin-skills/plain-writing/) | Makes every report a Mobbin skill writes read like a person wrote it, in plain interface terms. Use only when a Mobbin skill writes prose for the user or asks for this… |
+| [redesign-screen](../skills/design-skills/mobbin-skills/redesign-screen/) | Redesign any screen from patterns real apps ship. Share a screenshot, your code or a design file, and the skill finds how apps on Mobbin handle the same screen. Explore… |
+| [search](../skills/design-skills/mobbin-skills/search/) | Gets better results from every Mobbin search, so the references match what you're working on. Use before every call to search_screens, search_flows or search_sections… |
 
 ## awwwards-site-builder
 

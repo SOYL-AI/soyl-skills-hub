@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21",
+ "updated": "2026-11-29",
  "hub": "SOYL-AI/soyl-skills-hub",
  "sources": {
   "ai-platforms/MiroFish": {
@@ -222,6 +222,19 @@
    "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
    "stars": 68414,
    "github_checked": "2026-11-05"
+  },
+  "ai-platforms/munder-difflin": {
+   "category": "ai-platforms",
+   "repo": "munder-difflin",
+   "url": "https://github.com/HarnessMD/munder-difflin",
+   "branch": "main",
+   "commit": "9344e4cd2d640fa16fb1654836ad498603a32745",
+   "license": "MIT",
+   "skills": 18,
+   "added": "2026-11-29",
+   "description": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents",
+   "stars": 10158,
+   "github_checked": "2026-11-29"
   },
   "ai-platforms/ollama": {
    "category": "ai-platforms",
@@ -494,6 +507,19 @@
    "description": "赤龍 Crimson Loong: a 90 s dragon film in one HTML file. Pure three.js, every mesh, texture and note is code, zero assets.",
    "stars": 252,
    "github_checked": "2026-11-21"
+  },
+  "creative-coding/crucible": {
+   "category": "creative-coding",
+   "repo": "crucible",
+   "url": "https://github.com/codepawl/crucible",
+   "branch": "main",
+   "commit": "c03b6b0263125653005e081ace80b0c41a2c29fc",
+   "license": "MIT",
+   "skills": 2,
+   "added": "2026-11-29",
+   "description": "3D engine that AI agents drive",
+   "stars": 1073,
+   "github_checked": "2026-11-29"
   },
   "creative-coding/img2threejs": {
    "category": "creative-coding",
@@ -831,6 +857,19 @@
    "stars": 95064,
    "github_checked": "2026-10-30"
   },
+  "design-skills/mobbin-skills": {
+   "category": "design-skills",
+   "repo": "mobbin-skills",
+   "url": "https://github.com/mobbin/skills",
+   "branch": "main",
+   "commit": "29833bd81a9d40dc35b95f5a591b4561787f040a",
+   "license": "MIT",
+   "skills": 4,
+   "added": "2026-11-29",
+   "description": "Official Mobbin skills for designing and building UI with Mobbin, the industry standard in UI & UX design references for mobile apps, web apps, and websites",
+   "stars": 88,
+   "github_checked": "2026-11-29"
+  },
   "design-skills/motion-design-skill": {
    "category": "design-skills",
    "repo": "motion-design-skill",
@@ -935,6 +974,19 @@
    "stars": 252,
    "github_checked": "2026-10-30"
   },
+  "dev-workflow/SkillEvaluator": {
+   "category": "dev-workflow",
+   "repo": "SkillEvaluator",
+   "url": "https://github.com/NVIDIA/SkillEvaluator",
+   "branch": "main",
+   "commit": "faea417340a2a10ef9278c5f48ed6e68694a2398",
+   "license": "Apache-2.0",
+   "skills": 6,
+   "added": "2026-11-29",
+   "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+   "stars": 4657,
+   "github_checked": "2026-11-29"
+  },
   "dev-workflow/Understand-Anything": {
    "category": "dev-workflow",
    "repo": "Understand-Anything",
@@ -960,6 +1012,19 @@
    "description": "Z.ai's coding agent harness. Powerful, intelligent, extensible.",
    "stars": 8357,
    "github_checked": "2026-10-30"
+  },
+  "dev-workflow/agent-recall": {
+   "category": "dev-workflow",
+   "repo": "agent-recall",
+   "url": "https://github.com/JCodesMore/agent-recall",
+   "branch": "main",
+   "commit": "952de7de563d84eb83a18638c783973cff28ac33",
+   "license": "Apache-2.0",
+   "skills": 1,
+   "added": "2026-11-29",
+   "description": "Let your AI agents find and read any past conversation from Claude Code, Codex, OpenCode and Cursor.",
+   "stars": 17,
+   "github_checked": "2026-11-29"
   },
   "dev-workflow/agentguard": {
    "category": "dev-workflow",
@@ -1234,6 +1299,19 @@
    "stars": 78256,
    "github_checked": "2026-10-30"
   },
+  "dev-workflow/i-have-adhd": {
+   "category": "dev-workflow",
+   "repo": "i-have-adhd",
+   "url": "https://github.com/ayghri/i-have-adhd",
+   "branch": "main",
+   "commit": "bc3cc3caab7f4c296ac1fc8ad6b36797bee03825",
+   "license": "MIT",
+   "skills": 1,
+   "added": "2026-11-29",
+   "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+   "stars": 62960,
+   "github_checked": "2026-11-29"
+  },
   "dev-workflow/magpie": {
    "category": "dev-workflow",
    "repo": "magpie",
@@ -1350,6 +1428,19 @@
    "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
    "stars": 32737,
    "github_checked": "2026-10-30"
+  },
+  "dev-workflow/phone-harness": {
+   "category": "dev-workflow",
+   "repo": "phone-harness",
+   "url": "https://github.com/phone-harness/phone-harness",
+   "branch": "main",
+   "commit": "f5096606b10eb757d03467944bccd82f8aba385f",
+   "license": "MIT",
+   "skills": 1,
+   "added": "2026-11-29",
+   "description": "let your agent control your phone",
+   "stars": 6387,
+   "github_checked": "2026-11-29"
   },
   "dev-workflow/plannotator": {
    "category": "dev-workflow",
@@ -2026,6 +2117,19 @@
    "stars": 57300,
    "github_checked": "2026-10-30"
   },
+  "marketing-and-growth/minimalist-entrepreneur-skills": {
+   "category": "marketing-and-growth",
+   "repo": "minimalist-entrepreneur-skills",
+   "url": "https://github.com/slavingia/skills",
+   "branch": "main",
+   "commit": "eb9f57fba03ddb0382ed3bfe6654d3d7df128c70",
+   "license": "None",
+   "skills": 10,
+   "added": "2026-11-29",
+   "description": "Based on The Minimalist Entrepreneur by Sahil Lavingia",
+   "stars": 11255,
+   "github_checked": "2026-11-29"
+  },
   "marketing-and-growth/novu": {
    "category": "marketing-and-growth",
    "repo": "novu",
@@ -2402,6 +2506,18 @@
    "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
    "stars": 31335,
    "github_checked": "2026-10-30"
+  },
+  "research-and-scraping/grokbot-webhook-skill": {
+   "category": "research-and-scraping",
+   "repo": "grokbot-webhook-skill",
+   "url": "https://github.com/Eriice/grokbot-webhook-skill",
+   "branch": "main",
+   "commit": "be27cbdc071e3fc7bd5a5f0a7836458e4271d3fd",
+   "license": "None",
+   "skills": 1,
+   "added": "2026-11-29",
+   "stars": 3,
+   "github_checked": "2026-11-29"
   },
   "research-and-scraping/honest-thumbnails": {
    "category": "research-and-scraping",
@@ -2946,6 +3062,19 @@
    "stars": 75,
    "github_checked": "2026-10-30"
   },
+  "video-and-motion/AI-Video-Factory": {
+   "category": "video-and-motion",
+   "repo": "AI-Video-Factory",
+   "url": "https://github.com/ersinkoc/AI-Video-Factory",
+   "branch": "main",
+   "commit": "ae333c0fd6da946e159b877c531d326580029b88",
+   "license": "MIT",
+   "skills": 0,
+   "added": "2026-11-29",
+   "description": "AI video factory: from one topic to a finished, multilingual YouTube video. Claude agents write, plan, draw and review; a Studio keeps the human in charge.",
+   "stars": 766,
+   "github_checked": "2026-11-29"
+  },
   "video-and-motion/ClaudeAnimationBase": {
    "category": "video-and-motion",
    "repo": "ClaudeAnimationBase",
@@ -3153,6 +3282,19 @@
    "description": "Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Codex, Gemini CLI, Cursor.",
    "stars": 939,
    "github_checked": "2026-11-01"
+  },
+  "video-and-motion/brag": {
+   "category": "video-and-motion",
+   "repo": "brag",
+   "url": "https://github.com/latent-spaces/brag",
+   "branch": "main",
+   "commit": "06379432a9243c951dfcc051153be18d2d261044",
+   "license": "MIT",
+   "skills": 2,
+   "added": "2026-11-29",
+   "description": "You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.",
+   "stars": 22877,
+   "github_checked": "2026-11-29"
   },
   "video-and-motion/chatterbox": {
    "category": "video-and-motion",
@@ -3748,6 +3890,19 @@
    "skills": 0,
    "added": "2026-10-29",
    "github_checked": ""
+  },
+  "web-animation/svg.js": {
+   "category": "web-animation",
+   "repo": "svg.js",
+   "url": "https://github.com/svgdotjs/svg.js",
+   "branch": "master",
+   "commit": "4b8809b1554c44a84f8992cdbda60480336cc040",
+   "license": "MIT",
+   "skills": 0,
+   "added": "2026-11-29",
+   "description": "The lightweight library for manipulating and animating SVG",
+   "stars": 11967,
+   "github_checked": "2026-11-29"
   },
   "web-animation/theatre": {
    "category": "web-animation",
@@ -5146,6 +5301,221 @@
    "bytes": 2707
   },
   {
+   "name": "capabilities",
+   "description": "Your capability catalog. Read it once at boot. Lists the date skills, the external integrations (reached via the loopback broker), the usage limits and the engines and models available to you as an agent or a temp, and exactly how to call each. Read only. Consult it whenever you are unsure what tools or integrations you have or how to invoke them.",
+   "source": "ai-platforms/munder-difflin",
+   "upstream_path": "resources/skills/capabilities",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/ai-platforms/munder-difflin/capabilities",
+   "added": "2026-11-29",
+   "bytes": 13880
+  },
+  {
+   "name": "ian-xiaohei-illustrations",
+   "description": "生成 Ian 风格的中文正文配图。用于用户要求为中文文章、帖子、博客、Notion 文档、工作流文档、方法论、流程、结构、状态、隐喻或观点生成“怪诞”“小黑”“手绘”“正文配图”“文章插图”“配图建议”“shot list”“去标题/改图”等任务；默认使用小黑 IP、纯白手绘、少量红橙蓝批注、简洁清爽但天马行空的视觉风格。",
+   "source": "ai-platforms/munder-difflin",
+   "upstream_path": ".claude/skills/ian-xiaohei-illustrations",
+   "status": "link",
+   "reason": "Too big to copy here (14 MB)",
+   "license": "MIT",
+   "added": "2026-11-29",
+   "bytes": 13603661
+  },
+  {
+   "name": "last30Days",
+   "description": "Resolve \"last30Days\" to a concrete ISO date range relative to your run time — a rolling 30-day window ending today. Returns inclusive civil dates plus exact UTC instants so you have temporal context without computing dates by hand. Read-only: no writes, no network. Use before a \"last 30 days\" / trailing-month task (monthly trends, recent activity).",
+   "source": "ai-platforms/munder-difflin",
+   "upstream_path": "resources/skills/last30Days",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/ai-platforms/munder-difflin/last30days",
+   "added": "2026-11-29",
+   "bytes": 1260
+  },
+  {
+   "name": "last7Days",
+   "description": "Resolve \"last7Days\" to a concrete ISO date range relative to your run time — a rolling 7-day window ending today. Returns inclusive civil dates plus exact UTC instants so you have temporal context without computing dates by hand. Read-only: no writes, no network. Use before a \"last 7 days\" / trailing-week task.",
+   "source": "ai-platforms/munder-difflin",
+   "upstream_path": "resources/skills/last7Days",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/ai-platforms/munder-difflin/last7days",
+   "added": "2026-11-29",
+   "bytes": 1218
+  },
+  {
+   "name": "lastMonth",
+   "description": "Resolve \"lastMonth\" to a concrete ISO date range relative to your run time — the previous full calendar month. Returns inclusive civil dates plus exact UTC instants so you have temporal context without computing dates by hand. Read-only: no writes, no network. Use before a task over last month (monthly reports, month-end summaries).",
+   "source": "ai-platforms/munder-difflin",
+   "upstream_path": "resources/skills/lastMonth",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/ai-platforms/munder-difflin/lastmonth",
+   "added": "2026-11-29",
+   "bytes": 1237
+  },
+  {
+   "name": "lastQuarter",
+   "description": "Resolve \"lastQuarter\" to a concrete ISO date range relative to your run time — the previous full quarter. Returns inclusive civil dates plus exact UTC instants so you have temporal context without computing dates by hand. Read-only: no writes, no network. Use before a task over last quarter (quarterly reviews, QoQ comparisons).",
+   "source": "ai-platforms/munder-difflin",
+   "upstream_path": "resources/skills/lastQuarter",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/ai-platforms/munder-difflin/lastquarter",
+   "added": "2026-11-29",
+   "bytes": 1231
+  },
+  {
+   "name": "lastWeek",
+   "description": "Resolve \"lastWeek\" to a concrete ISO date range relative to your run time — the previous full week (Mon → Sun). Returns inclusive civil dates plus exact UTC instants so you have temporal context without computing dates by hand. Read-only: no writes, no network. Use before a task over the last complete week (weekly digests, week-over-week).",
+   "source": "ai-platforms/munder-difflin",
+   "upstream_path": "resources/skills/lastWeek",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/ai-platforms/munder-difflin/lastweek",
+   "added": "2026-11-29",
+   "bytes": 1247
+  },
+  {
+   "name": "lastYear",
+   "description": "Resolve \"lastYear\" to a concrete ISO date range relative to your run time — the previous full calendar year. Returns inclusive civil dates plus exact UTC instants so you have temporal context without computing dates by hand. Read-only: no writes, no network. Use before a task over last year (annual reports, year-over-year).",
+   "source": "ai-platforms/munder-difflin",
+   "upstream_path": "resources/skills/lastYear",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/ai-platforms/munder-difflin/lastyear",
+   "added": "2026-11-29",
+   "bytes": 1224
+  },
+  {
+   "name": "md-audit",
+   "description": "Read-only code quality audit — scan the current working directory for common issues (bugs, dead code, security hotspots, missing error handling) and return a prioritised findings report. No files are edited. Use when asked to \"audit the code\", \"quick audit\", \"find issues\", \"code scan\", or \"what's wrong with this codebase\". (munder-difflin)",
+   "source": "ai-platforms/munder-difflin",
+   "upstream_path": "resources/skills/md-audit",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/ai-platforms/munder-difflin/md-audit",
+   "added": "2026-11-29",
+   "bytes": 1456
+  },
+  {
+   "name": "md-fetch-summarize",
+   "description": "Fetch a URL and return a concise markdown summary of its content. Read-only: no files are written; the summary is returned as output only. Use when asked to \"fetch and summarize\", \"summarize this URL\", \"what does this page say\", or \"get the content of <url>\". Proactively suggest when the user pastes a URL and asks what it contains. (munder-difflin)",
+   "source": "ai-platforms/munder-difflin",
+   "upstream_path": "resources/skills/md-fetch-summarize",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/ai-platforms/munder-difflin/md-fetch-summarize",
+   "added": "2026-11-29",
+   "bytes": 1065
+  },
+  {
+   "name": "md-hive-sync",
+   "description": "Munder Difflin hive sync — runs the start-of-task hive protocol steps: reads memory.md, checks inbox/ for new messages, and reminds you to record durable facts in memory.md and write coordination files before ending. Use when asked to \"sync with the hive\", \"check my inbox\", \"hive status\", or \"hive sync\". Proactively suggest at the start of a new task if you haven't checked your hive inbox in this conversation. (munder-difflin)",
+   "source": "ai-platforms/munder-difflin",
+   "upstream_path": "resources/skills/md-hive-sync",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/ai-platforms/munder-difflin/md-hive-sync",
+   "added": "2026-11-29",
+   "bytes": 1362
+  },
+  {
+   "name": "temporal",
+   "description": "Resolve ANY named time window — today, yesterday, thisWeek, lastWeek, last7Days, last30Days, last90Days, thisMonth, lastMonth, thisQuarter, lastQuarter, thisYear, lastYear, last12Months — or an arbitrary range (lastNdays / lastNweeks / lastNmonths) to a concrete ISO date range relative to your run time. Read-only: no writes, no network. Use whenever a task is time-scoped and you need exact start/end dates without computing them by hand.",
+   "source": "ai-platforms/munder-difflin",
+   "upstream_path": "resources/skills/temporal",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/ai-platforms/munder-difflin/temporal",
+   "added": "2026-11-29",
+   "bytes": 10437
+  },
+  {
+   "name": "thisMonth",
+   "description": "Resolve \"thisMonth\" to a concrete ISO date range relative to your run time — this month so far (1st → today). Returns inclusive civil dates plus exact UTC instants so you have temporal context without computing dates by hand. Read-only: no writes, no network. Use before a month-to-date task (MTD metrics, \"so far this month\").",
+   "source": "ai-platforms/munder-difflin",
+   "upstream_path": "resources/skills/thisMonth",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/ai-platforms/munder-difflin/thismonth",
+   "added": "2026-11-29",
+   "bytes": 1233
+  },
+  {
+   "name": "thisQuarter",
+   "description": "Resolve \"thisQuarter\" to a concrete ISO date range relative to your run time — this quarter so far (quarter start → today). Returns inclusive civil dates plus exact UTC instants so you have temporal context without computing dates by hand. Read-only: no writes, no network. Use before a quarter-to-date task (QTD metrics, \"this quarter\").",
+   "source": "ai-platforms/munder-difflin",
+   "upstream_path": "resources/skills/thisQuarter",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/ai-platforms/munder-difflin/thisquarter",
+   "added": "2026-11-29",
+   "bytes": 1262
+  },
+  {
+   "name": "thisWeek",
+   "description": "Resolve \"thisWeek\" to a concrete ISO date range relative to your run time — this week so far (Monday → today). Returns inclusive civil dates plus exact UTC instants so you have temporal context without computing dates by hand. Read-only: no writes, no network. Use before a week-to-date task (this week's activity, weekly standups).",
+   "source": "ai-platforms/munder-difflin",
+   "upstream_path": "resources/skills/thisWeek",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/ai-platforms/munder-difflin/thisweek",
+   "added": "2026-11-29",
+   "bytes": 1237
+  },
+  {
+   "name": "thisYear",
+   "description": "Resolve \"thisYear\" to a concrete ISO date range relative to your run time — this year so far (Jan 1 → today). Returns inclusive civil dates plus exact UTC instants so you have temporal context without computing dates by hand. Read-only: no writes, no network. Use before a year-to-date task (YTD metrics, \"so far this year\").",
+   "source": "ai-platforms/munder-difflin",
+   "upstream_path": "resources/skills/thisYear",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/ai-platforms/munder-difflin/thisyear",
+   "added": "2026-11-29",
+   "bytes": 1229
+  },
+  {
+   "name": "today",
+   "description": "Resolve \"today\" to a concrete ISO date range relative to your run time — today. Returns inclusive civil dates plus exact UTC instants so you have temporal context without computing dates by hand. Read-only: no writes, no network. Use before any task scoped to today (today's logs, metrics, \"what happened today\").",
+   "source": "ai-platforms/munder-difflin",
+   "upstream_path": "resources/skills/today",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/ai-platforms/munder-difflin/today",
+   "added": "2026-11-29",
+   "bytes": 1177
+  },
+  {
+   "name": "yesterday",
+   "description": "Resolve \"yesterday\" to a concrete ISO date range relative to your run time — yesterday. Returns inclusive civil dates plus exact UTC instants so you have temporal context without computing dates by hand. Read-only: no writes, no network. Use before a task scoped to yesterday (daily reports, \"what changed yesterday\").",
+   "source": "ai-platforms/munder-difflin",
+   "upstream_path": "resources/skills/yesterday",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/ai-platforms/munder-difflin/yesterday",
+   "added": "2026-11-29",
+   "bytes": 1198
+  },
+  {
    "name": "code-change-verification",
    "description": "Run the required final formatting, lint, type, and test checks after eligible SDK changes pass review.",
    "source": "ai-platforms/openai-agents-python",
@@ -6367,6 +6737,30 @@
    "bytes": 64139408
   },
   {
+   "name": "build-crucible-scene",
+   "description": "Build, light, film and refine 3D scenes through the Crucible MCP server (npm package @codepawlhq/crucible). Use when an agent has the scene_* tools and must model parts, set materials, lights, HDRI, color looks, fog, lens and depth of field, animate a camera, lights, sun, sky and effects, bake light, fix z-fighting or recover from a tool error. Also for \"làm cảnh Crucible\", \"dựng cảnh 3D bằng Crucible\", \"model bị răng cưa\", \"ánh sáng cảnh Crucible\", \"đổ bóng\", \"sương mù Crucible\", \"camera Crucible\". Explosions, the PS1 retro look, vehicle dents and asking the person with pins or a lasso are covered too. Image and video export is the render-crucible-media skill.",
+   "source": "creative-coding/crucible",
+   "upstream_path": "skills/build-crucible-scene",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/creative-coding/crucible/build-crucible-scene",
+   "added": "2026-11-29",
+   "bytes": 116316
+  },
+  {
+   "name": "render-crucible-media",
+   "description": "Export a Crucible scene to PNG stills, render passes or an MP4 through the MCP render job tools (scene_render_submit, scene_render_status, scene_render_result) of the npm package @codepawlhq/crucible. Use when an agent must render an image or video of a scene, play a camera or light animation to video, cut shots with a timeline, add a score, write depth or object-ID passes, make a transparent frame sequence, path trace a still, pick a quality tier, choose GPU or CPU and an encoder, or stay inside memory limits. Also for \"render ảnh 3D\", \"render video 3D\", \"xuất mp4\", \"export Crucible\", \"render bị lỗi bộ nhớ\", \"chất lượng MSAA\". Scene building is the build-crucible-scene skill.",
+   "source": "creative-coding/crucible",
+   "upstream_path": "skills/render-crucible-media",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/creative-coding/crucible/render-crucible-media",
+   "added": "2026-11-29",
+   "bytes": 34432
+  },
+  {
    "name": "img2threejs",
    "description": "Turn an object or character reference image into a quality-gated, animation-ready procedural Three.js model built in code. Use for image-to-3D reconstruction, detail-accurate object rebuilds, stylized/likeness-maximized human characters, sculpt specs, and staged code generation.",
    "source": "creative-coding/img2threejs",
@@ -7130,6 +7524,54 @@
    "bytes": 2215187
   },
   {
+   "name": "best-practices",
+   "description": "Tells your agent what Mobbin can and can't do and how the Mobbin skills work together, so it picks the right one or says when Mobbin isn't the right tool. Read it first, before any other Mobbin skill or tools, when the user asks about Mobbin or its connection, or starts a design task Mobbin could help with, including one that's too big or outside what Mobbin does.",
+   "source": "design-skills/mobbin-skills",
+   "upstream_path": "skills/best-practices",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/design-skills/mobbin-skills/best-practices",
+   "added": "2026-11-29",
+   "bytes": 12543
+  },
+  {
+   "name": "plain-writing",
+   "description": "Makes every report a Mobbin skill writes read like a person wrote it, in plain interface terms. Use only when a Mobbin skill writes prose for the user or asks for this skill by name; not for writing outside Mobbin skills. Removes the tells of AI-generated writing (em dashes, puffery, design buzzwords, rule-of-three, sign-offs) without changing a fact or adding one.",
+   "source": "design-skills/mobbin-skills",
+   "upstream_path": "skills/plain-writing",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/design-skills/mobbin-skills/plain-writing",
+   "added": "2026-11-29",
+   "bytes": 14729
+  },
+  {
+   "name": "redesign-screen",
+   "description": "Redesign any screen from patterns real apps ship. Share a screenshot, your code or a design file, and the skill finds how apps on Mobbin handle the same screen. Explore a few directions or fix specific problems, and see the evidence behind each change. You get a before and after image and a short report. The redesign stays in your own design system, and anything that already works is kept. Use whenever the user points at a screen, section, or component they have, or at a reference, a Mobbin result, one or more Mobbin collections or the screens they saved, and asks to redesign, improve, restyle, or rebuild it, or to see a few directions for it.",
+   "source": "design-skills/mobbin-skills",
+   "upstream_path": "skills/redesign-screen",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/design-skills/mobbin-skills/redesign-screen",
+   "added": "2026-11-29",
+   "bytes": 150005
+  },
+  {
+   "name": "search",
+   "description": "Gets better results from every Mobbin search, so the references match what you're working on. Use before every call to search_screens, search_flows or search_sections. Covers the tool, writing an effective query, the mode, pulling more results, and what to do when a search falls short.",
+   "source": "design-skills/mobbin-skills",
+   "upstream_path": "skills/search",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/design-skills/mobbin-skills/search",
+   "added": "2026-11-29",
+   "bytes": 8405
+  },
+  {
    "name": "motion-design",
    "description": "Applies motion design principles to create emotionally-driven, technically sound animations and transitions. Provides timing, easing, choreography, and Disney animation principles adapted for UI. Use when creating animations, transitions, micro-interactions, loading states, page transitions, scroll-triggered effects, or any motion work. Works with CSS, Framer Motion, GSAP, Lottie, Spring, or any animation system.",
    "source": "design-skills/motion-design-skill",
@@ -7236,6 +7678,18 @@
    "hub_path": "skills/design-skills/ui-ux-pro-max-skill/ui-ux-pro-max",
    "added": "2026-10-29",
    "bytes": 3652495
+  },
+  {
+   "name": "agent-recall",
+   "description": "Search and read the user's past conversations with Claude Code, Codex, OpenCode and Cursor. Use when the user mentions earlier work or another chat (\"we discussed\", \"last time\", \"that session\", \"remember when\"), when an answer may already exist in a previous conversation, before asking the user to repeat context, or to catch up on recent work in a project.",
+   "source": "dev-workflow/agent-recall",
+   "upstream_path": ".",
+   "status": "mirrored",
+   "reason": "",
+   "license": "Apache-2.0",
+   "hub_path": "skills/dev-workflow/agent-recall/agent-recall",
+   "added": "2026-11-29",
+   "bytes": 335958
   },
   {
    "name": "agentguard",
@@ -10405,6 +10859,18 @@
    "bytes": 3367
   },
   {
+   "name": "i-have-adhd",
+   "description": "Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, give specific time estimates, make wins visible. Invoke with /i-have-adhd; stays on until \"stop adhd mode\".",
+   "source": "dev-workflow/i-have-adhd",
+   "upstream_path": "skills/i-have-adhd",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/dev-workflow/i-have-adhd/i-have-adhd",
+   "added": "2026-11-29",
+   "bytes": 9769
+  },
+  {
    "name": "ask-matt",
    "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
    "source": "dev-workflow/mattpocock-skills",
@@ -11461,6 +11927,18 @@
    "bytes": 3314
   },
   {
+   "name": "phone-harness",
+   "description": "Control the user's phone - an iPhone through the Mac's iPhone Mirroring window, an Android over adb, a rented cloud Android, or a cloud iPhone over HTTPS: open apps, tap, type, swipe, read the screen.",
+   "source": "dev-workflow/phone-harness",
+   "upstream_path": ".",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/dev-workflow/phone-harness/phone-harness",
+   "added": "2026-11-29",
+   "bytes": 1511243
+  },
+  {
    "name": "plannotator",
    "description": "Reference for using Plannotator (its `plannotator` tool when you have one, otherwise the CLI): plan review, code review, annotating files, URLs, folders, and running local apps, annotating the last assistant message, browsing archived plan decisions, exporting or sharing Guided Reviews, and the Plannotator Inbox (messages and questions the person answers later, without blocking you). Invoke when asked to use Plannotator for anything not covered by a more specific plannotator-* skill, and before you leave the person a decision, a question or finished work in the Plannotator Inbox (if another agent started you, report to it instead).",
    "source": "dev-workflow/plannotator",
@@ -11831,6 +12309,78 @@
    "hub_path": "skills/dev-workflow/security-audit-skill/security-audit",
    "added": "2026-11-05",
    "bytes": 319946
+  },
+  {
+   "name": "api-caller",
+   "description": "Call any REST API dynamically. Make GET, POST, PUT, DELETE requests to any endpoint with custom headers and JSON body.",
+   "source": "dev-workflow/SkillEvaluator",
+   "upstream_path": "src/skillevaluator/tier3/reference_skills/api-caller",
+   "status": "mirrored",
+   "reason": "",
+   "license": "Apache-2.0",
+   "hub_path": "skills/dev-workflow/SkillEvaluator/api-caller",
+   "added": "2026-11-29",
+   "bytes": 38456
+  },
+  {
+   "name": "calculator",
+   "description": "Evaluate mathematical expressions and unit conversions. Handles arithmetic, percentages, exponents, and common unit conversions (temperature, distance, weight). No external dependencies.",
+   "source": "dev-workflow/SkillEvaluator",
+   "upstream_path": "src/skillevaluator/tier3/reference_skills/calculator",
+   "status": "mirrored",
+   "reason": "",
+   "license": "Apache-2.0",
+   "hub_path": "skills/dev-workflow/SkillEvaluator/calculator",
+   "added": "2026-11-29",
+   "bytes": 10605
+  },
+  {
+   "name": "create-custom-grader",
+   "description": "Use when converting an existing benchmark, rubric, verifier, task YAML/JSON, or domain check into SkillEvaluator BYOG/BYOT custom evaluation.",
+   "source": "dev-workflow/SkillEvaluator",
+   "upstream_path": "src/skillevaluator/tier3/reference_skills/create-custom-grader",
+   "status": "mirrored",
+   "reason": "",
+   "license": "Apache-2.0",
+   "hub_path": "skills/dev-workflow/SkillEvaluator/create-custom-grader",
+   "added": "2026-11-29",
+   "bytes": 16300
+  },
+  {
+   "name": "skillevaluator",
+   "description": "Run and interpret SkillEvaluator for agent skills. Use for any skill benchmark or eval - validating or scoring a SKILL.md, writing evals.json test cases or evals config, explaining benchmark reports, verdicts and exit codes, or gating skills in CI.",
+   "source": "dev-workflow/SkillEvaluator",
+   "upstream_path": "skills/skillevaluator",
+   "status": "mirrored",
+   "reason": "",
+   "license": "Apache-2.0",
+   "hub_path": "skills/dev-workflow/SkillEvaluator/skillevaluator",
+   "added": "2026-11-29",
+   "bytes": 59332
+  },
+  {
+   "name": "task-list",
+   "description": "Required for 4+ step requests; add tasks at start and update status after each step.",
+   "source": "dev-workflow/SkillEvaluator",
+   "upstream_path": "src/skillevaluator/tier3/reference_skills/task-list",
+   "status": "mirrored",
+   "reason": "",
+   "license": "Apache-2.0",
+   "hub_path": "skills/dev-workflow/SkillEvaluator/task-list",
+   "added": "2026-11-29",
+   "bytes": 24138
+  },
+  {
+   "name": "text-analyzer",
+   "description": "Analyze text content and produce statistics including word count, line count, character count, sentence count, average word length, and most frequent words. Use when asked to analyze, count, or summarize a text or a text file (inline text or a file path such as input.txt), or when a request names text-analyzer.",
+   "source": "dev-workflow/SkillEvaluator",
+   "upstream_path": "src/skillevaluator/tier3/reference_skills/text-analyzer",
+   "status": "mirrored",
+   "reason": "",
+   "license": "Apache-2.0",
+   "hub_path": "skills/dev-workflow/SkillEvaluator/text-analyzer",
+   "added": "2026-11-29",
+   "bytes": 12434
   },
   {
    "name": "skill-inspector",
@@ -15752,6 +16302,116 @@
    "bytes": 51404
   },
   {
+   "name": "company-values",
+   "description": "Help define company values and culture for a minimalist business. Use when someone is setting up their company culture, preparing to hire, or wanting to codify what their company stands for.",
+   "source": "marketing-and-growth/minimalist-entrepreneur-skills",
+   "upstream_path": "skills/company-values",
+   "status": "link",
+   "reason": "No licence",
+   "license": "None",
+   "added": "2026-11-29",
+   "bytes": 4254
+  },
+  {
+   "name": "find-community",
+   "description": "Help identify and evaluate communities to build a minimalist business around. Use when someone is looking for a business idea, trying to find their community, or wondering where to start as an entrepreneur.",
+   "source": "marketing-and-growth/minimalist-entrepreneur-skills",
+   "upstream_path": "skills/find-community",
+   "status": "link",
+   "reason": "No licence",
+   "license": "None",
+   "added": "2026-11-29",
+   "bytes": 3008
+  },
+  {
+   "name": "first-customers",
+   "description": "Create a strategy for selling to your first 100 customers using the minimalist entrepreneur playbook. Use when someone has a product and needs to find customers, or is struggling with early sales.",
+   "source": "marketing-and-growth/minimalist-entrepreneur-skills",
+   "upstream_path": "skills/first-customers",
+   "status": "link",
+   "reason": "No licence",
+   "license": "None",
+   "added": "2026-11-29",
+   "bytes": 4210
+  },
+  {
+   "name": "grow-sustainably",
+   "description": "Evaluate business decisions through the lens of sustainable, profitable growth. Use when someone is making decisions about spending, hiring, fundraising, or scaling their business.",
+   "source": "marketing-and-growth/minimalist-entrepreneur-skills",
+   "upstream_path": "skills/grow-sustainably",
+   "status": "link",
+   "reason": "No licence",
+   "license": "None",
+   "added": "2026-11-29",
+   "bytes": 4697
+  },
+  {
+   "name": "marketing-plan",
+   "description": "Create a minimalist marketing plan focused on building an audience through content, not ads. Use when someone has product-market fit (~100 customers) and wants to scale with marketing, or needs a content strategy.",
+   "source": "marketing-and-growth/minimalist-entrepreneur-skills",
+   "upstream_path": "skills/marketing-plan",
+   "status": "link",
+   "reason": "No licence",
+   "license": "None",
+   "added": "2026-11-29",
+   "bytes": 4728
+  },
+  {
+   "name": "minimalist-review",
+   "description": "Review any business decision, plan, or strategy through the minimalist entrepreneur lens. Use when someone wants a gut-check on a business decision, wants to simplify their approach, or needs to decide between options.",
+   "source": "marketing-and-growth/minimalist-entrepreneur-skills",
+   "upstream_path": "skills/minimalist-review",
+   "status": "link",
+   "reason": "No licence",
+   "license": "None",
+   "added": "2026-11-29",
+   "bytes": 3525
+  },
+  {
+   "name": "mvp",
+   "description": "Guide building a minimum viable product the minimalist entrepreneur way — manual first, then processized, then productized. Use when someone is ready to build their first product or struggling with scope.",
+   "source": "marketing-and-growth/minimalist-entrepreneur-skills",
+   "upstream_path": "skills/mvp",
+   "status": "link",
+   "reason": "No licence",
+   "license": "None",
+   "added": "2026-11-29",
+   "bytes": 3829
+  },
+  {
+   "name": "pricing",
+   "description": "Help figure out pricing for a product or service using minimalist entrepreneur principles. Use when someone is setting prices, considering price changes, or struggling with what to charge.",
+   "source": "marketing-and-growth/minimalist-entrepreneur-skills",
+   "upstream_path": "skills/pricing",
+   "status": "link",
+   "reason": "No licence",
+   "license": "None",
+   "added": "2026-11-29",
+   "bytes": 3309
+  },
+  {
+   "name": "processize",
+   "description": "Turn a product idea into a manual-first process you can start delivering today. Use when you have an idea and want to figure out how to deliver value by hand before writing any code.",
+   "source": "marketing-and-growth/minimalist-entrepreneur-skills",
+   "upstream_path": "skills/processize",
+   "status": "link",
+   "reason": "No licence",
+   "license": "None",
+   "added": "2026-11-29",
+   "bytes": 4450
+  },
+  {
+   "name": "validate-idea",
+   "description": "Validate a business idea using the minimalist entrepreneur framework. Use when someone has a business idea and wants to test if it's worth pursuing before building anything.",
+   "source": "marketing-and-growth/minimalist-entrepreneur-skills",
+   "upstream_path": "skills/validate-idea",
+   "status": "link",
+   "reason": "No licence",
+   "license": "None",
+   "added": "2026-11-29",
+   "bytes": 3210
+  },
+  {
    "name": "add-channel-connect-button",
    "description": "Build a new channel Connect button (e.g. WhatsApp, Discord, LINE) in @novu/js and @novu/react following the existing SlackConnectButton, MsTeamsConnectButton, and TelegramConnectButton pattern. Use when adding connect/disconnect UI for a new chat channel/provider to the SDK — covering the SolidJS core component, the React wrapper, the channelConnections (OAuth) vs channelEndpoints (deep-link) data layer, the component registry, and package exports.",
    "source": "marketing-and-growth/novu",
@@ -19067,6 +19727,17 @@
    "hub_path": "skills/research-and-scraping/gbrain/webhook-transforms",
    "added": "2026-10-29",
    "bytes": 3070
+  },
+  {
+   "name": "grokbot-webhook",
+   "description": "通过 webhook 把需要 X(Twitter) 公开数据的任务交给用户本机的 Grok Bot（检索公开推文、读讨论串、查看公开账号的帖子），等它写回结果后继续工作。用户提到 Grok Bot、或要查 X 上的公开帖子时使用。不能读取收藏、私信、Following 时间线等需要登录用户账号的私有数据。",
+   "source": "research-and-scraping/grokbot-webhook-skill",
+   "upstream_path": "skills/grokbot-webhook",
+   "status": "link",
+   "reason": "No licence",
+   "license": "None",
+   "added": "2026-11-29",
+   "bytes": 14010
   },
   {
    "name": "last30days",
@@ -37944,6 +38615,29 @@
    "hub_path": "skills/video-and-motion/bang-motion/bang-motion",
    "added": "2026-11-01",
    "bytes": 2346582
+  },
+  {
+   "name": "brag",
+   "description": "Turn the current project website into a short, polished, shareable launch video using Hyperframes. Use when someone says \"/brag\", \"let's brag about this\", \"make a launch video\", \"turn this into a video\", or wants to share what they built. Reads the project code directly — no live URL or screenshots needed.",
+   "source": "video-and-motion/brag",
+   "upstream_path": "skills/brag",
+   "status": "link",
+   "reason": "Too big to copy here (17 MB)",
+   "license": "MIT",
+   "added": "2026-11-29",
+   "bytes": 16631826
+  },
+  {
+   "name": "brag-slim",
+   "description": "Turn a project directory or a website URL into a short, shareable launch video with music, motion, and share copy. One file, no bundled assets — built entirely by the model with the tools already on the machine. Use when someone says \"/brag-slim\", \"let's /brag about this\", \"brag about a website\", \"make a launch video\", or wants to show off what they built. If the /brag skill is also installed, let /brag handle those phrases; it hands off here on Opus 5.5, Sonnet 5.5 and Fable 5.2.",
+   "source": "video-and-motion/brag",
+   "upstream_path": "skills/brag-slim",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/video-and-motion/brag/brag-slim",
+   "added": "2026-11-29",
+   "bytes": 11484
   },
   {
    "name": "cinecode",

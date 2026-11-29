@@ -2,7 +2,7 @@
 
 three.js, WebGPU, shaders and 3D on the web.
 
-5 skills here and 12 linked to their source, from 6 projects. [All categories](../CATALOG.md)
+7 skills here and 12 linked to their source, from 7 projects. [All categories](../CATALOG.md)
 
 **To install a skill**, open it, copy the address from your browser and run `npx skills add <that address> -g -a claude-code`. More ways in [How to install](../README.md#install-a-skill). Skills marked ↗ live in their own repos: install them from there.
 
@@ -17,6 +17,17 @@ Modular cross-runtime WebGPU library for shaders, 3D scenes, GPU tensors, neural
 | [vgpu](../skills/creative-coding/vgpu/vgpu/) | Build, debug, test, and optimize WebGPU projects using vgpu, its CLI, or @vgpu packages. Use for vgpu API questions, WGSL workflows, browser or Node rendering… |
 | [vgpu-agent-flow](../skills/creative-coding/vgpu/vgpu-agent-flow/) | Lead workflow for developing vgpu features and Blender assets with the repository's subharness specialists. Use for agent-based research, API design, implementation… |
 | [visual-explainer](../skills/creative-coding/vgpu/visual-explainer/) | Use when the user asks to explain a problem, issue, PR, or feature as an infographic. Create a step-by-step visual explanation starting from user code or actions, with a… |
+
+## crucible
+
+[codepawl/crucible](https://github.com/codepawl/crucible) · MIT · ★ 1.1k · 2 here
+
+3D engine that AI agents drive
+
+| Skill | What it does |
+|---|---|
+| [build-crucible-scene](../skills/creative-coding/crucible/build-crucible-scene/) | Build, light, film and refine 3D scenes through the Crucible MCP server (npm package @codepawlhq/crucible). Use when an agent has the scene_* tools and must model parts… |
+| [render-crucible-media](../skills/creative-coding/crucible/render-crucible-media/) | Export a Crucible scene to PNG stills, render passes or an MP4 through the MCP render job tools (scene_render_submit, scene_render_status, scene_render_result) of the… |
 
 ## img2threejs
 

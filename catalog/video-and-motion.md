@@ -2,7 +2,7 @@
 
 Reels, explainers, motion graphics, captions and editing video with code.
 
-234 skills here and 35 linked to their source, from 35 projects. [All categories](../CATALOG.md)
+235 skills here and 36 linked to their source, from 36 projects. [All categories](../CATALOG.md)
 
 **To install a skill**, open it, copy the address from your browser and run `npx skills add <that address> -g -a claude-code`. More ways in [How to install](../README.md#install-a-skill). Skills marked ↗ live in their own repos: install them from there.
 
@@ -288,6 +288,17 @@ Agent skill for browser motion graphics — openers, promos, bumpers, kinetic ty
 | Skill | What it does |
 |---|---|
 | [bang-motion](../skills/video-and-motion/bang-motion/bang-motion/) | Membangun motion graphic sinematik di browser (promo video, opener, intro, bumper, kinetic typography, explainer/video penjelasan bergambar 16:9 atau 9:16) memakai HTML… |
+
+## brag
+
+[latent-spaces/brag](https://github.com/latent-spaces/brag) · MIT · ★ 22.9k · 1 here, 1 linked
+
+You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.
+
+| Skill | What it does |
+|---|---|
+| [brag-slim](../skills/video-and-motion/brag/brag-slim/) | Turn a project directory or a website URL into a short, shareable launch video with music, motion, and share copy. One file, no bundled assets — built entirely by the… |
+| [brag ↗](https://github.com/latent-spaces/brag/tree/main/skills/brag) | Turn the current project website into a short, polished, shareable launch video using Hyperframes. Use when someone says "/brag", "let's brag about this", "make a launch… *(Too big to copy here (17 MB): install it from the source.)* |
 
 ## claude-remotion-skill
 

@@ -2,7 +2,7 @@
 
 Planning, testing, debugging, code review, memory and shipping.
 
-545 skills here and 15 linked to their source, from 34 projects. [All categories](../CATALOG.md)
+554 skills here and 15 linked to their source, from 38 projects. [All categories](../CATALOG.md)
 
 **To install a skill**, open it, copy the address from your browser and run `npx skills add <that address> -g -a claude-code`. More ways in [How to install](../README.md#install-a-skill). Skills marked ↗ live in their own repos: install them from there.
 
@@ -419,6 +419,21 @@ Makes your AI agent think like the laziest senior dev in the room. The best code
 | [repomix-explorer](../skills/dev-workflow/repomix/repomix-explorer/) | Analyze or explore a codebase (remote or local repository) by packing it with the Repomix CLI, then reading and searching the generated output. Use when the user wants a… |
 | [website-maintainer](../skills/dev-workflow/repomix/website-maintainer/) | Use this skill when working on the Repomix documentation website in `website/` directory, including VitePress configuration, multi-language content, or translation… |
 
+## SkillEvaluator
+
+[NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) · Apache-2.0 · ★ 4.7k · 6 here
+
+Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI…
+
+| Skill | What it does |
+|---|---|
+| [api-caller](../skills/dev-workflow/SkillEvaluator/api-caller/) | Call any REST API dynamically. Make GET, POST, PUT, DELETE requests to any endpoint with custom headers and JSON body. |
+| [calculator](../skills/dev-workflow/SkillEvaluator/calculator/) | Evaluate mathematical expressions and unit conversions. Handles arithmetic, percentages, exponents, and common unit conversions (temperature, distance, weight). No… |
+| [create-custom-grader](../skills/dev-workflow/SkillEvaluator/create-custom-grader/) | Use when converting an existing benchmark, rubric, verifier, task YAML/JSON, or domain check into SkillEvaluator BYOG/BYOT custom evaluation. |
+| [skillevaluator](../skills/dev-workflow/SkillEvaluator/skillevaluator/) | Run and interpret SkillEvaluator for agent skills. Use for any skill benchmark or eval - validating or scoring a SKILL.md, writing evals.json test cases or evals config… |
+| [task-list](../skills/dev-workflow/SkillEvaluator/task-list/) | Required for 4+ step requests; add tasks at start and update status after each step. |
+| [text-analyzer](../skills/dev-workflow/SkillEvaluator/text-analyzer/) | Analyze text content and produce statistics including word count, line count, character count, sentence count, average word length, and most frequent words. Use when… |
+
 ## mise
 
 [jdx/mise](https://github.com/jdx/mise) · MIT · ★ 35.8k · 5 here
@@ -495,6 +510,16 @@ The open agent skills tool - npx skills
 | [pr-labeling](../skills/dev-workflow/vercel-skills-cli/pr-labeling/) | Classify a skills CLI pull request from its description and patch, while respecting existing labels. |
 | [triage](../skills/dev-workflow/vercel-skills-cli/triage/) | Identify focused, evidence-backed skills CLI bug fixes worth quuu's attention. |
 
+## agent-recall
+
+[JCodesMore/agent-recall](https://github.com/JCodesMore/agent-recall) · Apache-2.0 · ★ 17 · 1 here
+
+Let your AI agents find and read any past conversation from Claude Code, Codex, OpenCode and Cursor.
+
+| Skill | What it does |
+|---|---|
+| [agent-recall](../skills/dev-workflow/agent-recall/agent-recall/) | Search and read the user's past conversations with Claude Code, Codex, OpenCode and Cursor. Use when the user mentions earlier work or another chat ("we discussed"… |
+
 ## agentguard
 
 [GoPlusSecurity/agentguard](https://github.com/GoPlusSecurity/agentguard) · MIT · ★ 489 · 1 here
@@ -534,6 +559,26 @@ See how your app actually fits together. An interactive, plain-English map of yo
 | Skill | What it does |
 |---|---|
 | [floorplan](../skills/dev-workflow/floorplan/floorplan/) | Draw a floorplan of an app's codebase (one repo or several side by side), an interactive node-graph map where every subsystem, module, file and HTTP route has a… |
+
+## i-have-adhd
+
+[ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) · MIT · ★ 63k · 1 here
+
+A skill to stop your coding agent from burying the answer. ADHD-friendly output.
+
+| Skill | What it does |
+|---|---|
+| [i-have-adhd](../skills/dev-workflow/i-have-adhd/i-have-adhd/) | Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, give specific time estimates, make… |
+
+## phone-harness
+
+[phone-harness/phone-harness](https://github.com/phone-harness/phone-harness) · MIT · ★ 6.4k · 1 here
+
+let your agent control your phone
+
+| Skill | What it does |
+|---|---|
+| [phone-harness](../skills/dev-workflow/phone-harness/phone-harness/) | Control the user's phone - an iPhone through the Mac's iPhone Mirroring window, an Android over adb, a rented cloud Android, or a cloud iPhone over HTTPS: open apps… |
 
 ## prompt-master
 

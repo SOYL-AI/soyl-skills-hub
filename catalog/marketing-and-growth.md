@@ -2,7 +2,7 @@
 
 Copy, SEO, ads, launches, email, social media and sales.
 
-282 skills here and 6 linked to their source, from 21 projects. [All categories](../CATALOG.md)
+282 skills here and 16 linked to their source, from 22 projects. [All categories](../CATALOG.md)
 
 **To install a skill**, open it, copy the address from your browser and run `npx skills add <that address> -g -a claude-code`. More ways in [How to install](../README.md#install-a-skill). Skills marked ↗ live in their own repos: install them from there.
 
@@ -462,6 +462,25 @@ Kapso agent skills for WhatsApp.
 | [integrate-whatsapp ↗](https://github.com/gokapso/agent-skills/tree/master/skills/integrate-whatsapp) | Connect WhatsApp to your product with Kapso: onboard customers with setup links, detect connections, receive events via webhooks, and send messages/templates/media. Also… *(No licence: install it from the source.)* |
 | [integrate-whatsapp-calling ↗](https://github.com/gokapso/agent-skills/tree/master/skills/integrate-whatsapp-calling) | Connect voice agents to WhatsApp Calling through Kapso. Use for Calling setup, signed call webhooks, inbound answering, outbound permission and dialing, native… *(No licence: install it from the source.)* |
 | [observe-whatsapp ↗](https://github.com/gokapso/agent-skills/tree/master/skills/observe-whatsapp) | Observe and troubleshoot WhatsApp in Kapso: search Logs across API, Meta webhook, workflow, and webhook-delivery events; debug message delivery; inspect webhook retries… *(No licence: install it from the source.)* |
+
+## minimalist-entrepreneur-skills
+
+[slavingia/skills](https://github.com/slavingia/skills) · ★ 11.3k · 10 linked
+
+Based on The Minimalist Entrepreneur by Sahil Lavingia
+
+| Skill | What it does |
+|---|---|
+| [company-values ↗](https://github.com/slavingia/skills/tree/main/skills/company-values) | Help define company values and culture for a minimalist business. Use when someone is setting up their company culture, preparing to hire, or wanting to codify what… *(No licence: install it from the source.)* |
+| [find-community ↗](https://github.com/slavingia/skills/tree/main/skills/find-community) | Help identify and evaluate communities to build a minimalist business around. Use when someone is looking for a business idea, trying to find their community, or… *(No licence: install it from the source.)* |
+| [first-customers ↗](https://github.com/slavingia/skills/tree/main/skills/first-customers) | Create a strategy for selling to your first 100 customers using the minimalist entrepreneur playbook. Use when someone has a product and needs to find customers, or is… *(No licence: install it from the source.)* |
+| [grow-sustainably ↗](https://github.com/slavingia/skills/tree/main/skills/grow-sustainably) | Evaluate business decisions through the lens of sustainable, profitable growth. Use when someone is making decisions about spending, hiring, fundraising, or scaling… *(No licence: install it from the source.)* |
+| [marketing-plan ↗](https://github.com/slavingia/skills/tree/main/skills/marketing-plan) | Create a minimalist marketing plan focused on building an audience through content, not ads. Use when someone has product-market fit (~100 customers) and wants to scale… *(No licence: install it from the source.)* |
+| [minimalist-review ↗](https://github.com/slavingia/skills/tree/main/skills/minimalist-review) | Review any business decision, plan, or strategy through the minimalist entrepreneur lens. Use when someone wants a gut-check on a business decision, wants to simplify… *(No licence: install it from the source.)* |
+| [mvp ↗](https://github.com/slavingia/skills/tree/main/skills/mvp) | Guide building a minimum viable product the minimalist entrepreneur way — manual first, then processized, then productized. Use when someone is ready to build their… *(No licence: install it from the source.)* |
+| [pricing ↗](https://github.com/slavingia/skills/tree/main/skills/pricing) | Help figure out pricing for a product or service using minimalist entrepreneur principles. Use when someone is setting prices, considering price changes, or struggling… *(No licence: install it from the source.)* |
+| [processize ↗](https://github.com/slavingia/skills/tree/main/skills/processize) | Turn a product idea into a manual-first process you can start delivering today. Use when you have an idea and want to figure out how to deliver value by hand before… *(No licence: install it from the source.)* |
+| [validate-idea ↗](https://github.com/slavingia/skills/tree/main/skills/validate-idea) | Validate a business idea using the minimalist entrepreneur framework. Use when someone has a business idea and wants to test if it's worth pursuing before building… *(No licence: install it from the source.)* |
 
 ## ppt-master
 

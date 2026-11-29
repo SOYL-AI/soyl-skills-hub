@@ -4,7 +4,7 @@
 script a reel, build a landing page, research a market, edit a video. New ones come out every day. SOYL Academy
 collects them, checks each licence, and keeps them here so anyone can find one and start using it.
 
-<!-- stats -->**2,230 skills** you can install from here, **992 more** listed with a link to their source, from **163 projects**. Updated 2026-11-21.<!-- /stats -->
+<!-- stats -->**2,263 skills** you can install from here, **1,005 more** listed with a link to their source, from **173 projects**. Updated 2026-11-29.<!-- /stats -->
 
 [Browse the catalog](CATALOG.md) · [Install a skill](#install-a-skill) · [Design language](design-language/) · [Add a skill](CONTRIBUTING.md)
 

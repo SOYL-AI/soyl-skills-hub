@@ -6,6 +6,7 @@ Projects we keep next to the skills: libraries, lists and tools with no SKILL.md
 
 | Project | What it is | Licence |
 |---|---|---|
+| [AI-Video-Factory](https://github.com/ersinkoc/AI-Video-Factory) | AI video factory: from one topic to a finished, multilingual YouTube video. Claude agents write, plan, draw and review; a Studio keeps the human in charge. | MIT |
 | [artcraft](https://github.com/storytold/artcraft) | ArtCraft is an intentional crafting engine for artists, designers, and filmmakers | Apache-2.0+MIT |
 | [awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly. | MIT |
 | [chatterbox](https://github.com/resemble-ai/chatterbox) | SoTA open-source TTS | MIT |
@@ -43,6 +44,7 @@ Projects we keep next to the skills: libraries, lists and tools with no SKILL.md
 | [lenis](https://github.com/darkroomengineering/lenis) | Smooth scroll as it should be | MIT |
 | [lottie-web](https://github.com/airbnb/lottie-web) | Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/ | MIT |
 | [string-tune](https://www.npmjs.com/package/@fiddle-digital/string-tune) | — | none |
+| [svg.js](https://github.com/svgdotjs/svg.js) | The lightweight library for manipulating and animating SVG | MIT |
 | [theatre](https://github.com/theatre-js/theatre) | Motion design editor for the web | Apache-2.0 |
 | [wawa-vfx](https://github.com/wass08/wawa-vfx) | A simple and versatile VFX engine for Threejs & React Three Fiber | MIT |
 

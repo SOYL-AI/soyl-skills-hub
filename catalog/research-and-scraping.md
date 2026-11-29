@@ -2,7 +2,7 @@
 
 Web and paper research, notebooks, scraping and second brains.
 
-129 skills here and 7 linked to their source, from 11 projects. [All categories](../CATALOG.md)
+129 skills here and 8 linked to their source, from 12 projects. [All categories](../CATALOG.md)
 
 **To install a skill**, open it, copy the address from your browser and run `npx skills add <that address> -g -a claude-code`. More ways in [How to install](../README.md#install-a-skill). Skills marked ↗ live in their own repos: install them from there.
 
@@ -138,6 +138,14 @@ Academic Research Skills for Claude Code: research → write → review → revi
 | [academic-pipeline ↗](https://github.com/Imbad0202/academic-research-skills/tree/main/academic-pipeline) | Orchestrator for the full academic research pipeline: research -> write -> integrity check -> review -> revise -> re-review -> re-revise -> final integrity check ->… *(Non-commercial licence: install it from the source.)* |
 | [deep-research ↗](https://github.com/Imbad0202/academic-research-skills/tree/main/deep-research) | Universal deep research agent team. 13-agent pipeline for rigorous academic research on any topic. 8 modes: full research, quick brief, paper review, lit-review… *(Non-commercial licence: install it from the source.)* |
 | [sr-screener ↗](https://github.com/Imbad0202/academic-research-skills/tree/main/sr-screener) | Protocol-driven study screening for systematic, scoping and rapid reviews. Turns a proposal or PROSPERO protocol into confirmed eligibility rules, then screens… *(Non-commercial licence: install it from the source.)* |
+
+## grokbot-webhook-skill
+
+[Eriice/grokbot-webhook-skill](https://github.com/Eriice/grokbot-webhook-skill) · ★ 3 · 1 linked
+
+| Skill | What it does |
+|---|---|
+| [grokbot-webhook ↗](https://github.com/Eriice/grokbot-webhook-skill/tree/main/skills/grokbot-webhook) | 通过 webhook 把需要 X(Twitter) 公开数据的任务交给用户本机的 Grok Bot（检索公开推文、读讨论串、查看公开账号的帖子），等它写回结果后继续工作。用户提到 Grok Bot、或要查 X 上的公开帖子时使用。不能读取收藏、私信、Following 时间线等需要登录用户账号的私有数据。 *(No licence: install it from the source.)* |
 
 ## last30days-skill
 

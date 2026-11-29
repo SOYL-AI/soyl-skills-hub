@@ -2,7 +2,7 @@
 
 Skills that ship with agent frameworks, RAG systems and model tooling.
 
-170 skills here and 34 linked to their source, from 11 projects. [All categories](../CATALOG.md)
+187 skills here and 35 linked to their source, from 12 projects. [All categories](../CATALOG.md)
 
 **To install a skill**, open it, copy the address from your browser and run `npx skills add <that address> -g -a claude-code`. More ways in [How to install](../README.md#install-a-skill). Skills marked ↗ live in their own repos: install them from there.
 
@@ -196,6 +196,33 @@ A lightweight, powerful framework for multi-agent workflows
 | [runtime-behavior-probe](../skills/ai-platforms/openai-agents-python/runtime-behavior-probe/) | Plan controlled runtime probes when explicitly invoked; execute only after the required probe approval. |
 | [sensitive-logging-audit](../skills/ai-platforms/openai-agents-python/sensitive-logging-audit/) | Audit or fix sensitive-data exposure in Python SDK diagnostics, exceptions, logging, and telemetry. |
 | [test-coverage-improver](../skills/ai-platforms/openai-agents-python/test-coverage-improver/) | Measure Python SDK coverage or address measured coverage gaps. Use for coverage audits and metric regressions, not routine test additions. |
+
+## munder-difflin
+
+[HarnessMD/munder-difflin](https://github.com/HarnessMD/munder-difflin) · MIT · ★ 10.2k · 17 here, 1 linked
+
+Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents
+
+| Skill | What it does |
+|---|---|
+| [capabilities](../skills/ai-platforms/munder-difflin/capabilities/) | Your capability catalog. Read it once at boot. Lists the date skills, the external integrations (reached via the loopback broker), the usage limits and the engines and… |
+| [last30Days](../skills/ai-platforms/munder-difflin/last30days/) | Resolve "last30Days" to a concrete ISO date range relative to your run time — a rolling 30-day window ending today. Returns inclusive civil dates plus exact UTC instants… |
+| [last7Days](../skills/ai-platforms/munder-difflin/last7days/) | Resolve "last7Days" to a concrete ISO date range relative to your run time — a rolling 7-day window ending today. Returns inclusive civil dates plus exact UTC instants… |
+| [lastMonth](../skills/ai-platforms/munder-difflin/lastmonth/) | Resolve "lastMonth" to a concrete ISO date range relative to your run time — the previous full calendar month. Returns inclusive civil dates plus exact UTC instants so… |
+| [lastQuarter](../skills/ai-platforms/munder-difflin/lastquarter/) | Resolve "lastQuarter" to a concrete ISO date range relative to your run time — the previous full quarter. Returns inclusive civil dates plus exact UTC instants so you… |
+| [lastWeek](../skills/ai-platforms/munder-difflin/lastweek/) | Resolve "lastWeek" to a concrete ISO date range relative to your run time — the previous full week (Mon → Sun). Returns inclusive civil dates plus exact UTC instants so… |
+| [lastYear](../skills/ai-platforms/munder-difflin/lastyear/) | Resolve "lastYear" to a concrete ISO date range relative to your run time — the previous full calendar year. Returns inclusive civil dates plus exact UTC instants so you… |
+| [md-audit](../skills/ai-platforms/munder-difflin/md-audit/) | Read-only code quality audit — scan the current working directory for common issues (bugs, dead code, security hotspots, missing error handling) and return a prioritised… |
+| [md-fetch-summarize](../skills/ai-platforms/munder-difflin/md-fetch-summarize/) | Fetch a URL and return a concise markdown summary of its content. Read-only: no files are written; the summary is returned as output only. Use when asked to "fetch and… |
+| [md-hive-sync](../skills/ai-platforms/munder-difflin/md-hive-sync/) | Munder Difflin hive sync — runs the start-of-task hive protocol steps: reads memory.md, checks inbox/ for new messages, and reminds you to record durable facts in… |
+| [temporal](../skills/ai-platforms/munder-difflin/temporal/) | Resolve ANY named time window — today, yesterday, thisWeek, lastWeek, last7Days, last30Days, last90Days, thisMonth, lastMonth, thisQuarter, lastQuarter, thisYear… |
+| [thisMonth](../skills/ai-platforms/munder-difflin/thismonth/) | Resolve "thisMonth" to a concrete ISO date range relative to your run time — this month so far (1st → today). Returns inclusive civil dates plus exact UTC instants so… |
+| [thisQuarter](../skills/ai-platforms/munder-difflin/thisquarter/) | Resolve "thisQuarter" to a concrete ISO date range relative to your run time — this quarter so far (quarter start → today). Returns inclusive civil dates plus exact UTC… |
+| [thisWeek](../skills/ai-platforms/munder-difflin/thisweek/) | Resolve "thisWeek" to a concrete ISO date range relative to your run time — this week so far (Monday → today). Returns inclusive civil dates plus exact UTC instants so… |
+| [thisYear](../skills/ai-platforms/munder-difflin/thisyear/) | Resolve "thisYear" to a concrete ISO date range relative to your run time — this year so far (Jan 1 → today). Returns inclusive civil dates plus exact UTC instants so… |
+| [today](../skills/ai-platforms/munder-difflin/today/) | Resolve "today" to a concrete ISO date range relative to your run time — today. Returns inclusive civil dates plus exact UTC instants so you have temporal context… |
+| [yesterday](../skills/ai-platforms/munder-difflin/yesterday/) | Resolve "yesterday" to a concrete ISO date range relative to your run time — yesterday. Returns inclusive civil dates plus exact UTC instants so you have temporal… |
+| [ian-xiaohei-illustrations ↗](https://github.com/HarnessMD/munder-difflin/tree/main/.claude/skills/ian-xiaohei-illustrations) | 生成 Ian 风格的中文正文配图。用于用户要求为中文文章、帖子、博客、Notion 文档、工作流文档、方法论、流程、结构、状态、隐喻或观点生成“怪诞”“小黑”“手绘”“正文配图”“文章插图”“配图建议”“shot list”“去标题/改图”等任务；默认使用小黑 IP、纯白手绘、少量红橙蓝批注、简洁清爽但天马行空的视觉风格。 *(Too big to copy here (14 MB): install it from the source.)* |
 
 ## langflow
 
