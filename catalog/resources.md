@@ -15,8 +15,10 @@ Projects we keep next to the skills: libraries, lists and tools with no SKILL.md
 | [Drift](https://github.com/CutWire-Studios/Drift) | Drift is a free, open-source, beginner-friendly desktop video editor built with Qt 6 and FFmpeg. | GPL-3.0 |
 | [FFmpeg](https://github.com/FFmpeg/FFmpeg) | Mirror of https://git.ffmpeg.org/ffmpeg.git | LGPL |
 | [freefield](https://github.com/neuregex/freefield) | — | MIT |
+| [lumreels](https://github.com/lumtekvn/lumreels) | Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents. | MIT |
 | [manim](https://github.com/ManimCommunity/manim) | A community-maintained Python framework for creating mathematical animations. | MIT |
 | [mixamo-llm-mocap](https://github.com/squall01337/mixamo-llm-mocap) | Turn any video into a Mixamo-rig animation - GVHMR estimator, spec-driven retarget, FK apply in Blender via MCP. Works with any Mixamo character; built to be operated end-to-end by an AI agent. | MIT |
+| [motion-canvas](https://github.com/motion-canvas/motion-canvas) | Visualize Your Ideas With Code | MIT |
 | [motion-skills](https://github.com/iart-ai/motion-skills) | 50 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 14 installable packs. By… | MIT |
 | [motion-track](https://github.com/zayyid123/motion-track) | AI-powered studio for creating animated isometric stickers with a visual editor, motion timeline, and GIF, MP4 & transparent MOV export. | MIT |
 | [MotionClone](https://github.com/blixvip/MotionClone) | Rebuild a reference video as an editable HyperFrames project, compare the match against the original, and export an MP4. | none |

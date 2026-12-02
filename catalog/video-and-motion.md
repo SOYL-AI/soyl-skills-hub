@@ -2,7 +2,7 @@
 
 Reels, explainers, motion graphics, captions and editing video with code.
 
-235 skills here and 36 linked to their source, from 36 projects. [All categories](../CATALOG.md)
+235 skills here and 38 linked to their source, from 38 projects. [All categories](../CATALOG.md)
 
 **To install a skill**, open it, copy the address from your browser and run `npx skills add <that address> -g -a claude-code`. More ways in [How to install](../README.md#install-a-skill). Skills marked ↗ live in their own repos: install them from there.
 
@@ -350,15 +350,15 @@ Beta: The truly free, open-source, local-first, cross-platform video editor. Scr
 |---|---|
 | [run-concat](../skills/video-and-motion/Concat/run-concat/) | Build, launch, and verify the Concat desktop app after a code change. Use this whenever the user asks to run Concat, test a change in the app, check whether something… |
 
-## lemo-opuscar
+## make-the-film
 
-[lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) · MIT · ★ 10.4k · 1 here
+[JamesDimachkie/make-the-film](https://github.com/JamesDimachkie/make-the-film) · Apache-2.0 · ★ 239 · 1 here
 
-A toolbox of film styles made in code for Claude Code: 66 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：66 种现成风格，也能做出你自己的
+Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief
 
 | Skill | What it does |
 |---|---|
-| [lemo-opuscar](../skills/video-and-motion/lemo-opuscar/lemo-opuscar/) | Direct and produce a short film made entirely in code, in one of the styles of the Lemo-Opuscar library (e.g. Impasto Oil Painting 油画厚涂, Watercolor Brush 水彩笔刷, Ukiyo-e… |
+| [make-the-film](../skills/video-and-motion/make-the-film/make-the-film/) | How to work when making a short film or motion piece with picture and sound from an open brief, such as a one-line prompt, a launch film, a title sequence or a showreel… |
 
 ## MoneyPrinterTurbo
 
@@ -475,6 +475,16 @@ Clone any viral video with AI agents. Not just a script, the whole workflow: swa
 |---|---|
 | [hypit ↗](https://github.com/hypit-ai/hypit/tree/main/skills/hypit) | Direct and produce videos with Hypit, primarily through generated media and authored components while incorporating briefs, references or supplied material; includes… *(Source-available licence: install it from the source.)* |
 
+## lemo-opuscar
+
+[lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) · Non-commercial · ★ 23.8k · 1 linked
+
+A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
+
+| Skill | What it does |
+|---|---|
+| [lemo-opuscar ↗](https://github.com/lemomo-ai/lemo-opuscar/tree/main/tools/directory) | Direct and produce a short film made entirely in code, in one of the styles of the Lemo-Opuscar library (e.g. Impasto Oil Painting 油画厚涂, Watercolor Brush 水彩笔刷, Ukiyo-e… *(Non-commercial licence: install it from the source.)* |
+
 ## Maestro
 
 [Blizaine/Maestro](https://github.com/Blizaine/Maestro) · Unknown · ★ 914 · 1 linked
@@ -494,6 +504,16 @@ Motion films that never cut to the next slide: every beat grows out of the one b
 | Skill | What it does |
 |---|---|
 | [onetake ↗](https://github.com/feitangyuan/onetake) | Make short product / skill motion videos (10–30 s, narrated feature demos up to ~60 s) the way high-end launch clips are made — kinetic type, real UI as the material, a… *(Non-commercial licence: install it from the source.)* |
+
+## papercraft
+
+[xikhar/papercraft](https://github.com/xikhar/papercraft) · MIT · ★ 2.5k · 1 linked
+
+Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style
+
+| Skill | What it does |
+|---|---|
+| [papercraft ↗](https://github.com/xikhar/papercraft/tree/main/skills/papercraft) | Builds games, interactive scenes, web pages, animations and videos (any format: 16:9, a vertical 9:16 Reel, square, 4K) in a handcrafted pop-up book papercraft style… *(Too big to copy here (6 MB): install it from the source.)* |
 
 ## remotion-skills
 

@@ -1,12 +1,12 @@
 # Catalog
 
-2263 skills you can install from this repo, and 1005 more listed with a link to their source, from 173 projects. Updated 2026-11-29.
+2265 skills you can install from this repo, and 1008 more listed with a link to their source, from 178 projects. Updated 2026-12-02.
 
 | Category | Here | Linked | What's in it |
 |---|---:|---:|---|
-| [Video and motion](catalog/video-and-motion.md) | 235 | 36 | Reels, explainers, motion graphics, captions and editing video with code. |
-| [Design](catalog/design-skills.md) | 56 | 6 | Taste, layout, type, colour, design systems, critique and studying great sites. |
-| [Web animation](catalog/web-animation.md) | 34 | 0 | GSAP, scroll-driven motion and animation for websites. |
+| [Video and motion](catalog/video-and-motion.md) | 235 | 38 | Reels, explainers, motion graphics, captions and editing video with code. |
+| [Design](catalog/design-skills.md) | 58 | 6 | Taste, layout, type, colour, design systems, critique and studying great sites. |
+| [Web animation](catalog/web-animation.md) | 34 | 1 | GSAP, scroll-driven motion and animation for websites. |
 | [Creative coding](catalog/creative-coding.md) | 7 | 12 | three.js, WebGPU, shaders and 3D on the web. |
 | [UI components](catalog/ui-components.md) | 31 | 8 | Component libraries, icons and interface kits. |
 | [Marketing and growth](catalog/marketing-and-growth.md) | 282 | 16 | Copy, SEO, ads, launches, email, social media and sales. |
@@ -28,6 +28,11 @@
 
 | Skill | Category | Added |
 |---|---|---|
+| [stick-scene ↗](https://github.com/nilbuild/stick-scene) | Web animation | 2026-12-02 |
+| [papercraft ↗](https://github.com/xikhar/papercraft/tree/main/skills/papercraft) | Video and motion | 2026-12-02 |
+| [make-the-film](skills/video-and-motion/make-the-film/make-the-film/) | Video and motion | 2026-12-02 |
+| [unslop](skills/design-skills/unslop/unslop/) | Design | 2026-12-02 |
+| [material-expressive-skill](skills/design-skills/material-expressive-skill/material-expressive-skill/) | Design | 2026-12-02 |
 | [brag-slim](skills/video-and-motion/brag/brag-slim/) | Video and motion | 2026-11-29 |
 | [brag ↗](https://github.com/latent-spaces/brag/tree/main/skills/brag) | Video and motion | 2026-11-29 |
 | [grokbot-webhook ↗](https://github.com/Eriice/grokbot-webhook-skill/tree/main/skills/grokbot-webhook) | Research and scraping | 2026-11-29 |
@@ -63,13 +68,8 @@
 | [thisQuarter](skills/ai-platforms/munder-difflin/thisquarter/) | AI platforms | 2026-11-29 |
 | [thisMonth](skills/ai-platforms/munder-difflin/thismonth/) | AI platforms | 2026-11-29 |
 | [temporal](skills/ai-platforms/munder-difflin/temporal/) | AI platforms | 2026-11-29 |
-| [md-hive-sync](skills/ai-platforms/munder-difflin/md-hive-sync/) | AI platforms | 2026-11-29 |
-| [md-fetch-summarize](skills/ai-platforms/munder-difflin/md-fetch-summarize/) | AI platforms | 2026-11-29 |
-| [md-audit](skills/ai-platforms/munder-difflin/md-audit/) | AI platforms | 2026-11-29 |
-| [lastYear](skills/ai-platforms/munder-difflin/lastyear/) | AI platforms | 2026-11-29 |
-| [lastWeek](skills/ai-platforms/munder-difflin/lastweek/) | AI platforms | 2026-11-29 |
 
 ## More
 
-- [Libraries and resources](catalog/resources.md): 130 libraries, lists and tools that aren't skills.
+- [Libraries and resources](catalog/resources.md): 132 libraries, lists and tools that aren't skills.
 - [catalog/skills.json](catalog/skills.json): everything above as data.

@@ -2,7 +2,7 @@
 
 Taste, layout, type, colour, design systems, critique and studying great sites.
 
-56 skills here and 6 linked to their source, from 19 projects. [All categories](../CATALOG.md)
+58 skills here and 6 linked to their source, from 21 projects. [All categories](../CATALOG.md)
 
 **To install a skill**, open it, copy the address from your browser and run `npx skills add <that address> -g -a claude-code`. More ways in [How to install](../README.md#install-a-skill). Skills marked ↗ live in their own repos: install them from there.
 
@@ -157,6 +157,16 @@ The design vocabulary for your coding agent. Steer with polish and bolder, revie
 |---|---|
 | [impeccable](../skills/design-skills/impeccable/impeccable/) | Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing… |
 
+## material-expressive-skill
+
+[asimawdah/material-expressive-skill](https://github.com/asimawdah/material-expressive-skill) · MIT · ★ 82 · 1 here
+
+An AI Agent Skill for designing, implementing, and reviewing production-ready interfaces with Material 3 Expressive across Android, Flutter, Web, and other platforms. Covers expressive design principles, theming, motion, adaptive layouts, accessibility, and platform-aware implementation.
+
+| Skill | What it does |
+|---|---|
+| [material-expressive-skill](../skills/design-skills/material-expressive-skill/material-expressive-skill/) | Design, implement, modernize, and review production interfaces with Material 3 and Material 3 Expressive. Use for Material Design tasks, expressive components, Material… |
+
 ## motion-design-skill
 
 [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) · MIT · ★ 2.6k · 1 here
@@ -176,6 +186,16 @@ Agent skills that give coding agents taste: art direction, reference images and 
 | Skill | What it does |
 |---|---|
 | [design-taste-frontend](../skills/design-skills/taste-skill/design-taste-frontend/) | tasteskill v2, the anti-slop frontend skill. Art direction for websites, distilled from a study of 247 curated gallery sites (One Page Love, Awwwards Sites of the Day)… |
+
+## unslop
+
+[heydamir/unslop](https://github.com/heydamir/unslop) · CC0-1.0 · ★ 24.9k · 1 here
+
+A Claude skill that turns vibecoded, AI-looking UI into a designed interface
+
+| Skill | What it does |
+|---|---|
+| [unslop](../skills/design-skills/unslop/unslop/) | Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type… |
 
 ## anatomy
 

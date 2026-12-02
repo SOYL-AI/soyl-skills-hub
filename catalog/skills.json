@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-02",
  "hub": "SOYL-AI/soyl-skills-hub",
  "sources": {
   "ai-platforms/MiroFish": {
@@ -857,6 +857,19 @@
    "stars": 95064,
    "github_checked": "2026-10-30"
   },
+  "design-skills/material-expressive-skill": {
+   "category": "design-skills",
+   "repo": "material-expressive-skill",
+   "url": "https://github.com/asimawdah/material-expressive-skill",
+   "branch": "main",
+   "commit": "301cbb9906cd18969933ffee7c8c26b92c36e7cc",
+   "license": "MIT",
+   "skills": 1,
+   "added": "2026-12-02",
+   "description": "An AI Agent Skill for designing, implementing, and reviewing production-ready interfaces with Material 3 Expressive across Android, Flutter, Web, and other platforms. Covers expressive design principles, theming, motion, adaptive layouts, accessibility, and platform-aware implementation.",
+   "stars": 82,
+   "github_checked": "2026-12-02"
+  },
   "design-skills/mobbin-skills": {
    "category": "design-skills",
    "repo": "mobbin-skills",
@@ -921,6 +934,19 @@
    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "stars": 142486,
    "github_checked": "2026-10-30"
+  },
+  "design-skills/unslop": {
+   "category": "design-skills",
+   "repo": "unslop",
+   "url": "https://github.com/heydamir/unslop",
+   "branch": "main",
+   "commit": "620163eedb3529d9cd23a3994ed8d287d06f760d",
+   "license": "CC0-1.0",
+   "skills": 1,
+   "added": "2026-12-02",
+   "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+   "stars": 24903,
+   "github_checked": "2026-12-02"
   },
   "dev-workflow/DigUp": {
    "category": "dev-workflow",
@@ -3534,13 +3560,39 @@
    "repo": "lemo-opuscar",
    "url": "https://github.com/lemomo-ai/lemo-opuscar",
    "branch": "main",
-   "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
-   "license": "MIT",
+   "commit": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+   "license": "Non-commercial",
    "skills": 1,
    "added": "2026-10-29",
-   "description": "A toolbox of film styles made in code for Claude Code: 66 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：66 种现成风格，也能做出你自己的",
-   "stars": 10352,
-   "github_checked": "2026-11-01"
+   "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+   "stars": 23785,
+   "github_checked": "2026-12-02"
+  },
+  "video-and-motion/lumreels": {
+   "category": "video-and-motion",
+   "repo": "lumreels",
+   "url": "https://github.com/lumtekvn/lumreels",
+   "branch": "main",
+   "commit": "699e9395d8ed3427674bf369b1065bd2e9dca8f4",
+   "license": "MIT",
+   "skills": 0,
+   "added": "2026-12-02",
+   "description": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
+   "stars": 231,
+   "github_checked": "2026-12-02"
+  },
+  "video-and-motion/make-the-film": {
+   "category": "video-and-motion",
+   "repo": "make-the-film",
+   "url": "https://github.com/JamesDimachkie/make-the-film",
+   "branch": "main",
+   "commit": "95450e856f78e34f78905f3f156f1a5b7d5d7ed6",
+   "license": "Apache-2.0",
+   "skills": 1,
+   "added": "2026-12-02",
+   "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+   "stars": 239,
+   "github_checked": "2026-12-02"
   },
   "video-and-motion/manim": {
    "category": "video-and-motion",
@@ -3567,6 +3619,19 @@
    "description": "Turn any video into a Mixamo-rig animation - GVHMR estimator, spec-driven retarget, FK apply in Blender via MCP. Works with any Mixamo character; built to be operated end-to-end by an AI agent.",
    "stars": 418,
    "github_checked": "2026-10-30"
+  },
+  "video-and-motion/motion-canvas": {
+   "category": "video-and-motion",
+   "repo": "motion-canvas",
+   "url": "https://github.com/motion-canvas/motion-canvas",
+   "branch": "main",
+   "commit": "7b91435c301d530351dcf5ebb91dd139c002e405",
+   "license": "MIT",
+   "skills": 0,
+   "added": "2026-12-02",
+   "description": "Visualize Your Ideas With Code",
+   "stars": 20659,
+   "github_checked": "2026-12-02"
   },
   "video-and-motion/motion-graphics-skills": {
    "category": "video-and-motion",
@@ -3658,6 +3723,19 @@
    "description": "Agent skills that turn a song and its lyrics into a hand-painted watercolour music video (p5.brush + headless Chrome + ffmpeg), following PDoomVideo's pipeline",
    "stars": 59,
    "github_checked": "2026-11-12"
+  },
+  "video-and-motion/papercraft": {
+   "category": "video-and-motion",
+   "repo": "papercraft",
+   "url": "https://github.com/xikhar/papercraft",
+   "branch": "main",
+   "commit": "30e9aaff8aa244e2237f3ea8921952dcd2e8cda8",
+   "license": "MIT",
+   "skills": 1,
+   "added": "2026-12-02",
+   "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+   "stars": 2451,
+   "github_checked": "2026-12-02"
   },
   "video-and-motion/recordly": {
    "category": "video-and-motion",
@@ -3879,6 +3957,19 @@
    "description": "The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer.",
    "stars": 48622,
    "github_checked": "2026-11-05"
+  },
+  "web-animation/stick-scene": {
+   "category": "web-animation",
+   "repo": "stick-scene",
+   "url": "https://github.com/nilbuild/stick-scene",
+   "branch": "main",
+   "commit": "ca84311177a020c2dff7dfd9cb2e7b786288c1ab",
+   "license": "MIT",
+   "skills": 1,
+   "added": "2026-12-02",
+   "description": "Skill to draw stick figure animated visuals",
+   "stars": 730,
+   "github_checked": "2026-12-02"
   },
   "web-animation/string-tune": {
    "category": "web-animation",
@@ -7524,6 +7615,18 @@
    "bytes": 2215187
   },
   {
+   "name": "material-expressive-skill",
+   "description": "Design, implement, modernize, and review production interfaces with Material 3 and Material 3 Expressive. Use for Material Design tasks, expressive components, Material theming, motion, adaptive layouts, cross-platform Material mapping, and Material-focused accessibility reviews.",
+   "source": "design-skills/material-expressive-skill",
+   "upstream_path": ".",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/design-skills/material-expressive-skill/material-expressive-skill",
+   "added": "2026-12-02",
+   "bytes": 283814
+  },
+  {
    "name": "best-practices",
    "description": "Tells your agent what Mobbin can and can't do and how the Mobbin skills work together, so it picks the right one or says when Mobbin isn't the right tool. Read it first, before any other Mobbin skill or tools, when the user asks about Mobbin or its connection, or starts a design task Mobbin could help with, including one that's too big or outside what Mobbin does.",
    "source": "design-skills/mobbin-skills",
@@ -7678,6 +7781,18 @@
    "hub_path": "skills/design-skills/ui-ux-pro-max-skill/ui-ux-pro-max",
    "added": "2026-10-29",
    "bytes": 3652495
+  },
+  {
+   "name": "unslop",
+   "description": "Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a real hero visual with an image tool when one is available. Use when the user asks to unslop, polish, clean up or redesign a screen so it stops looking AI-generated, or when a UI shows the usual tells like purple gradients, glows, gradient text, emoji labels, \"New ✨\" badges, glossy blobs, uppercase tracked labels, pulsing elements or uneven spacing. Works on React, Tailwind, HTML and CSS, for dashboards, apps and landing pages.",
+   "source": "design-skills/unslop",
+   "upstream_path": "skills/unslop",
+   "status": "mirrored",
+   "reason": "",
+   "license": "CC-BY-4.0",
+   "hub_path": "skills/design-skills/unslop/unslop",
+   "added": "2026-12-02",
+   "bytes": 1448193
   },
   {
    "name": "agent-recall",
@@ -39539,15 +39654,14 @@
   },
   {
    "name": "lemo-opuscar",
-   "description": "Direct and produce a short film made entirely in code, in one of the styles of the Lemo-Opuscar library (e.g. Impasto Oil Painting 油画厚涂, Watercolor Brush 水彩笔刷, Ukiyo-e 浮世绘, Satellite Briefing 卫星简报, Exploded Teardown 产品拆解). Use when the user asks for a video, film, short, promo, explainer or animation (视频、短片、动画、宣传片) in a named style, including explainers built from real material such as satellite imagery, laser scans, CAD files or archive scans (数据解说、科普、产品拆解), and new films cut from real archive footage and documents (剪辑与纪实, e.g. 用档案影像剪一支新闻片); when they want a film about their own topic and haven't chosen a style (help them choose); when they want to change a style into their own, make their own style from a blank page, or use a style they saved (改风格、从空白开始、我的风格); when they start the skill without saying what they want; or when they ask which film styles there are. Not for plain editing, trimming or converting the user's existing video files.",
+   "description": "Direct and produce a short film made entirely in code, in one of the styles of the Lemo-Opuscar library (e.g. Impasto Oil Painting 油画厚涂, Watercolor Brush 水彩笔刷, Ukiyo-e 浮世绘, Satellite Briefing 卫星简报, Exploded Teardown 产品拆解). Use when the user asks for a video, film, short, promo, explainer or animation (视频、短片、动画、宣传片) in a named style, including explainers built from real material such as satellite imagery, laser scans, CAD files or archive scans (数据解说、科普、产品拆解), and new films cut from real archive footage and documents (剪辑纪实, e.g. 用档案影像剪一支新闻片); when they want a film about their own topic and haven't chosen a style (help them choose); when they want to change a style into their own, make their own style from a blank page, or use a style they saved (改风格、从空白开始、我的风格); when they start the skill without saying what they want; or when they ask which film styles there are. Not for plain editing, trimming or converting the user's existing video files.",
    "source": "video-and-motion/lemo-opuscar",
    "upstream_path": "tools/directory",
-   "status": "mirrored",
-   "reason": "",
-   "license": "MIT",
-   "hub_path": "skills/video-and-motion/lemo-opuscar/lemo-opuscar",
+   "status": "link",
+   "reason": "Non-commercial licence",
+   "license": "Non-commercial",
    "added": "2026-10-29",
-   "bytes": 126012
+   "bytes": 130140
   },
   {
    "name": "maestro-promptbench",
@@ -39559,6 +39673,18 @@
    "license": "Non-commercial",
    "added": "2026-11-05",
    "bytes": 4420
+  },
+  {
+   "name": "make-the-film",
+   "description": "How to work when making a short film or motion piece with picture and sound from an open brief, such as a one-line prompt, a launch film, a title sequence or a showreel. Use when the film is yours to make end to end.",
+   "source": "video-and-motion/make-the-film",
+   "upstream_path": "skills/make-the-film",
+   "status": "mirrored",
+   "reason": "",
+   "license": "Apache-2.0",
+   "hub_path": "skills/video-and-motion/make-the-film/make-the-film",
+   "added": "2026-12-02",
+   "bytes": 9141
   },
   {
    "name": "moneyprinterturbo-video",
@@ -41213,6 +41339,17 @@
    "bytes": 12056
   },
   {
+   "name": "papercraft",
+   "description": "Builds games, interactive scenes, web pages, animations and videos (any format: 16:9, a vertical 9:16 Reel, square, 4K) in a handcrafted pop-up book papercraft style, for any subject (a Mars base, a reef city, a village): printed cardstock pieces with thin cut edges that fold up on hinges from a printed ground, soft layered shadows coloured by the world, a tilt-shift macro lens, calm hinge motion and soft paper sounds, built in the browser with three.js or Canvas/SVG/CSS and no image generation needed. Use when something should look, move or sound like paper or card (pop-up, papercraft, paper diorama, cut-out, made of paper, handmade, storybook). Not for real folding instructions, printable craft patterns, or paper as in documents.",
+   "source": "video-and-motion/papercraft",
+   "upstream_path": "skills/papercraft",
+   "status": "link",
+   "reason": "Too big to copy here (6 MB)",
+   "license": "MIT",
+   "added": "2026-12-02",
+   "bytes": 6492240
+  },
+  {
    "name": "anime-cel",
    "description": "Make Japanese TV-anime style videos (MP4) with code — cel-shaded characters with tapered line art, big detailed eyes, hair clumps with a specular band, comedic anime reactions (sweat drop, anger vein, sparkle eyes, ≥< eyes, dot eyes, tears), painted skies with cumulus clouds, school/street/classroom/rooftop sets with time-of-day palettes, speed/focus lines, impact frames, dramatic zooms, smears, sakura petals and anime subtitles (CJK). Canvas 2D rendered frame by frame in headless Chrome, encoded with ffmpeg. Use when a reference video or brief calls for anime / 動畫 / 日系動畫 / アニメ / cel-shaded / slice-of-life / school romance / shōnen-style reactions, or when the video-clone router picks the anime-cel style. 2D only; characters are original (Hina, Ren) or new ones built on the same rig.",
    "source": "video-and-motion/reelmimic",
@@ -42145,6 +42282,17 @@
    "hub_path": "skills/web-animation/pixijs/pixijs-ticker",
    "added": "2026-11-05",
    "bytes": 8992
+  },
+  {
+   "name": "stick-scene",
+   "description": "Make small hand-drawn stick-figure scenes for landing pages and sites, where a stick figure works a machine or prop that shows what a product does (pull a lever, pin a note, stamp a page). Each one is an interactive canvas widget, `<stick-scene>`, that idles quietly and plays one short action on click, hover or scroll into view. Use when the user asks for a stick figure animation, a \"worker\" or \"crew\" scene, an animated explainer or doodle widget for a landing page, something \"like the stick figures on my story page\", or wants a product's feature shown as a little animated scene.",
+   "source": "web-animation/stick-scene",
+   "upstream_path": ".",
+   "status": "link",
+   "reason": "Too big to copy here (7 MB)",
+   "license": "MIT",
+   "added": "2026-12-02",
+   "bytes": 6665505
   }
  ]
 }

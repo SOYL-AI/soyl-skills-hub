@@ -2,7 +2,7 @@
 
 GSAP, scroll-driven motion and animation for websites.
 
-34 skills here and 0 linked to their source, from 2 projects. [All categories](../CATALOG.md)
+34 skills here and 1 linked to their source, from 3 projects. [All categories](../CATALOG.md)
 
 **To install a skill**, open it, copy the address from your browser and run `npx skills add <that address> -g -a claude-code`. More ways in [How to install](../README.md#install-a-skill). Skills marked ↗ live in their own repos: install them from there.
 
@@ -57,3 +57,13 @@ Official AI skills for GSAP. These skills teach AI coding agents how to correctl
 | [gsap-scrolltrigger](../skills/web-animation/gsap-skills/gsap-scrolltrigger/) | Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers. Use when building or recommending scroll-based animation, parallax, pinned… |
 | [gsap-timeline](../skills/web-animation/gsap-skills/gsap-timeline/) | Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. Use when sequencing animations, choreographing keyframes, or when the user… |
 | [gsap-utils](../skills/web-animation/gsap-skills/gsap-utils/) | Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use when the user asks about gsap.utils, clamp… |
+
+## stick-scene
+
+[nilbuild/stick-scene](https://github.com/nilbuild/stick-scene) · MIT · ★ 730 · 1 linked
+
+Skill to draw stick figure animated visuals
+
+| Skill | What it does |
+|---|---|
+| [stick-scene ↗](https://github.com/nilbuild/stick-scene) | Make small hand-drawn stick-figure scenes for landing pages and sites, where a stick figure works a machine or prop that shows what a product does (pull a lever, pin a… *(Too big to copy here (7 MB): install it from the source.)* |
