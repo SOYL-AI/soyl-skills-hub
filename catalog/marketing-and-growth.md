@@ -2,7 +2,7 @@
 
 Copy, SEO, ads, launches, email, social media and sales.
 
-282 skills here and 16 linked to their source, from 22 projects. [All categories](../CATALOG.md)
+293 skills here and 17 linked to their source, from 24 projects. [All categories](../CATALOG.md)
 
 **To install a skill**, open it, copy the address from your browser and run `npx skills add <that address> -g -a claude-code`. More ways in [How to install](../README.md#install-a-skill). Skills marked ↗ live in their own repos: install them from there.
 
@@ -321,6 +321,26 @@ Eleven free Claude skills that test a business before you launch it: a board tra
 | [founder-plan](../skills/marketing-and-growth/founder-skill/founder-plan/) | Your business planner. Compiles everything the other founder skills wrote (the board's verdict, the competitors, the buyer panel, pricing, the offer, the CFO's numbers… |
 | [founder-pricing](../skills/marketing-and-growth/founder-skill/founder-pricing/) | Finds the price buyers will actually pay. Reads the consumer panel's four price answers per buyer into a Van Westendorp price-sensitivity range (too cheap, a bargain… |
 
+## seed-skill
+
+[Jakeschincariol/seed-skill](https://github.com/Jakeschincariol/seed-skill) · MIT · ★ 397 · 11 here
+
+11 Claude skills that take your startup from idea to funded: competitor research, investor matching, a business plan, a pitch deck and a closer that books your investor calls.
+
+| Skill | What it does |
+|---|---|
+| [seed-closer](../skills/marketing-and-growth/seed-skill/seed-closer/) | The Closer. Sends personalised outreach emails to investors, manages the conversations and keeps following up until an investor call is booked, and nothing leaves the… |
+| [seed-coach](../skills/marketing-and-growth/seed-skill/seed-coach/) | Pitch Coach. Rehearses the investor call with you: drills the hard questions investors ask (market, competition, traction, unit economics, team, why now, risks, the… |
+| [seed-dataroom](../skills/marketing-and-growth/seed-skill/seed-dataroom/) | Data Room Builder. Assembles the data room investors ask for and tells you what is missing. Lays out the nine standard folders (01 Company, 02 Pitch deck, 03 Financials… |
+| [seed-deck](../skills/marketing-and-growth/seed-skill/seed-deck/) | Pitch Deck Designer. Turns the business plan into a 10-slide pitch deck in the order investors expect: title, problem, solution, market, competition, business model… |
+| [seed-investors](../skills/marketing-and-growth/seed-skill/seed-investors/) | Investor Finder. Researches the best investors for your idea from public sources only (the firm's own site, public profiles found through web search, SEC EDGAR Form D… |
+| [seed-market](../skills/marketing-and-growth/seed-skill/seed-market/) | Market Sizer. Sizes your market the way investors check it: TAM top-down (population x share x spend a year), SAM bottom-up (customers you can reach x purchases a year x… |
+| [seed-model](../skills/marketing-and-growth/seed-skill/seed-model/) | Financial Modeler. Builds the 36-month financial model behind your raise: customers, orders, GMV, revenue (GMV x your take rate), contribution, payroll, marketing (new… |
+| [seed-plan](../skills/marketing-and-growth/seed-skill/seed-plan/) | Business Planner. Turns your idea into a business plan investors can read: the nine sections (executive summary, problem, solution, market, competition, business model… |
+| [seed-scout](../skills/marketing-and-growth/seed-skill/seed-scout/) | Competitor Scout. Finds the weak points of your competitors in their own App Store reviews: searches the App Store for the apps people already use for your idea, reads… |
+| [seed-terms](../skills/marketing-and-growth/seed-skill/seed-terms/) | Term Sheet Reader. Reads a SAFE or a term sheet in plain English, does the dilution math and flags the clauses to ask a lawyer about. Works out what a post-money SAFE… |
+| [seed-updates](../skills/marketing-and-growth/seed-skill/seed-updates/) | Investor Updates. Writes the monthly investor update that keeps investors warm: a TL;DR, every metric with its month-over-month growth, highlights, lowlights, the asks… |
+
 ## youtube-agent-skill
 
 [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) · MIT · ★ 3.7k · 11 here
@@ -449,6 +469,16 @@ Run Google Lighthouse on your entire site.
 | Skill | What it does |
 |---|---|
 | [unlighthouse](../skills/marketing-and-growth/unlighthouse/unlighthouse/) | Run Google Lighthouse on every page of a site with the unlighthouse CLI, and fail CI on low scores with unlighthouse-ci. Use when a task mentions unlighthouse… |
+
+## claude-skills-llm-council
+
+[aiwithremy/claude-skills-llm-council](https://github.com/aiwithremy/claude-skills-llm-council) · ★ 3.6k · 1 linked
+
+LLM Council — a Claude Code skill that runs your decisions through 5 AI advisors with peer review
+
+| Skill | What it does |
+|---|---|
+| [llm-council ↗](https://github.com/aiwithremy/claude-skills-llm-council) | Run any question, idea, or decision through a council of 5 AI advisors who independently analyze it, peer-review each other anonymously, and synthesize a final verdict… *(No licence: install it from the source.)* |
 
 ## kapso-whatsapp-skills
 

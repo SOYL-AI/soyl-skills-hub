@@ -2,7 +2,7 @@
 
 Taste, layout, type, colour, design systems, critique and studying great sites.
 
-58 skills here and 6 linked to their source, from 21 projects. [All categories](../CATALOG.md)
+64 skills here and 7 linked to their source, from 25 projects. [All categories](../CATALOG.md)
 
 **To install a skill**, open it, copy the address from your browser and run `npx skills add <that address> -g -a claude-code`. More ways in [How to install](../README.md#install-a-skill). Skills marked ↗ live in their own repos: install them from there.
 
@@ -99,6 +99,29 @@ An agent skill that builds award-caliber websites from one line
 | [awwwards](../skills/design-skills/awwwards-site-builder/awwwards/) | Build award-caliber websites from a one-line prompt such as "make me a portfolio, my name is Ana". Uses the bar of sites that win Awwwards Site of the Day as a quality… |
 | [jury](../skills/design-skills/awwwards-site-builder/jury/) | Score any website the way an Awwwards jury would, from evidence alone. Screenshots every page type on desktop, a throttled phone and reduced motion, measures LCP, CLS… |
 
+## doop
+
+[doop-design/doop](https://github.com/doop-design/doop) · AGPL-3.0 · ★ 2.7k · 2 here
+
+The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in.
+
+| Skill | What it does |
+|---|---|
+| [doop-design](../skills/design-skills/doop/doop-design/) | Create, inspect, and refine HTML designs on a shared Doop canvas. Use when the user asks to work in Doop, provides a Doop canvas URL, or asks to implement a design from… |
+| [local-app](../skills/design-skills/doop/local-app/) | Get the doop app running locally for the user to try a change in their own Chrome, seeded and signed in, several apps side by side (a branch next to main, dev or… |
+
+## unparalleled-skillset
+
+[Phantom-Con-Artist/unparalleled-skillset](https://github.com/Phantom-Con-Artist/unparalleled-skillset) · MIT · ★ 78 · 2 here, 1 linked
+
+Agent skills for bespoke websites and app UI: product-derived direction, no generic AI templates, and a Playwright screenshot review loop. Installs into Claude Code, Codex, Cursor, Copilot, Gemini and more via npx.
+
+| Skill | What it does |
+|---|---|
+| [unparalleled-ui](../skills/design-skills/unparalleled-skillset/unparalleled-ui/) | Designs, builds, redesigns and audits application interfaces people work in: dashboards, data tables, editors, forms, settings, inboxes, admin views and complex… |
+| [unparalleled-website](../skills/design-skills/unparalleled-skillset/unparalleled-website/) | Designs, builds, redesigns and audits public websites, landing pages, portfolios and immersive product stories, including 2D, 3D, scroll-driven and audio-synchronized… |
+| [unparalleled ↗](https://github.com/Phantom-Con-Artist/unparalleled-skillset/tree/main/.agents/skills/unparalleled) | Command router and creative direction for the Unparalleled design skills. Use when the user types /unparalleled &lt;command> (upgrade, polish, audit, intent, brandkit… *(Too big to copy here (6 MB): install it from the source.)* |
+
 ## ai-design-skills
 
 [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills) · MIT · ★ 12k · 1 here
@@ -157,6 +180,16 @@ The design vocabulary for your coding agent. Steer with polish and bolder, revie
 |---|---|
 | [impeccable](../skills/design-skills/impeccable/impeccable/) | Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing… |
 
+## inkworks-skill
+
+[Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) · MIT · ★ 998 · 1 here
+
+Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.
+
+| Skill | What it does |
+|---|---|
+| [inkworks](../skills/design-skills/inkworks-skill/inkworks/) | Builds interactive 3D "how it works" explainer pages for any machine or mechanism (engines, pumps, locks, gearboxes, turbines, printers, hearts) in the Inkworks look, a… |
+
 ## material-expressive-skill
 
 [asimawdah/material-expressive-skill](https://github.com/asimawdah/material-expressive-skill) · MIT · ★ 82 · 1 here
@@ -196,6 +229,16 @@ A Claude skill that turns vibecoded, AI-looking UI into a designed interface
 | Skill | What it does |
 |---|---|
 | [unslop](../skills/design-skills/unslop/unslop/) | Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type… |
+
+## unslop-anything
+
+[erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) · MIT · ★ 3.7k · 1 here
+
+Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.
+
+| Skill | What it does |
+|---|---|
+| [unslop-anything](../skills/design-skills/unslop-anything/unslop-anything/) | Find and fix AI-generated, vibe-coded, or template-looking UI and UX in mobile apps, web apps, and websites. Mobile - SwiftUI, UIKit, Jetpack Compose, React Native… |
 
 ## anatomy
 

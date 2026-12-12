@@ -17,6 +17,7 @@ Projects we keep next to the skills: libraries, lists and tools with no SKILL.md
 | [freefield](https://github.com/neuregex/freefield) | — | MIT |
 | [lumreels](https://github.com/lumtekvn/lumreels) | Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents. | MIT |
 | [manim](https://github.com/ManimCommunity/manim) | A community-maintained Python framework for creating mathematical animations. | MIT |
+| [mimvox](https://github.com/tarpetos/mimvox) | Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version. | PolyForm-Noncommercial |
 | [mixamo-llm-mocap](https://github.com/squall01337/mixamo-llm-mocap) | Turn any video into a Mixamo-rig animation - GVHMR estimator, spec-driven retarget, FK apply in Blender via MCP. Works with any Mixamo character; built to be operated end-to-end by an AI agent. | MIT |
 | [motion-canvas](https://github.com/motion-canvas/motion-canvas) | Visualize Your Ideas With Code | MIT |
 | [motion-skills](https://github.com/iart-ai/motion-skills) | 50 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 14 installable packs. By… | MIT |
@@ -34,6 +35,7 @@ Projects we keep next to the skills: libraries, lists and tools with no SKILL.md
 
 | Project | What it is | Licence |
 |---|---|---|
+| [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. | MIT |
 | [Compositor](https://github.com/robbietilton/Compositor) | The Photoshop alternative for Mac | MIT |
 | [screenshot-to-code](https://github.com/abi/screenshot-to-code) | Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue) | MIT |
 
@@ -127,6 +129,7 @@ Projects we keep next to the skills: libraries, lists and tools with no SKILL.md
 | [headroom](https://github.com/headroomlabs-ai/headroom) | Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server. | Apache-2.0 |
 | [magpie](https://github.com/yetone/magpie) | Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar. | MIT |
 | [markdoc](https://github.com/markdoc/markdoc) | A powerful, flexible, Markdown-based authoring framework. | MIT |
+| [mcpfs](https://github.com/openai/mcpfs) | MCP Filesystem Tools | Apache-2.0 |
 | [openclaude](https://github.com/Twigpine/openclaude) | runs anywhere. uses anything | MIT |
 | [pentagi](https://github.com/vxcontrol/pentagi) | Fully autonomous AI Agents system capable of performing complex penetration testing tasks | MIT |
 | [playwright-mcp](https://github.com/microsoft/playwright-mcp) | Playwright MCP server | Apache-2.0 |
@@ -144,11 +147,13 @@ Projects we keep next to the skills: libraries, lists and tools with no SKILL.md
 | [graphiti](https://github.com/getzep/graphiti) | Build Real-Time Knowledge Graphs for AI Agents | Apache-2.0 |
 | [laya](https://github.com/NandhaKishorM/laya) | Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per… | Apache-2.0 |
 | [letta](https://github.com/letta-ai/letta) | Platform for stateful agents: AI with advanced memory that can learn and self-improve over time. | Apache-2.0 |
+| [Luna-Translator](https://github.com/VUILabsAI/Luna-Translator) | The world's fastest real-time speech-to-speech simultaneous interpreting product & open-source solution — fastest, most accurate, most scenario-ready across Web, iOS, macOS & Android (Luna API… | Apache-2.0 |
 | [MiroFish](https://github.com/666ghj/MiroFish) | A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物 | AGPL-3.0 |
 | [ollama](https://github.com/ollama/ollama) | Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | MIT |
 | [open-glean](https://github.com/hydra-db/open-glean) | An open-source AI platform for knowledge work. Connect your apps, find answers, and get work done. | Apache-2.0 |
 | [openjev](https://github.com/razorback16/openjev) | Open, Jev-compatible System One decision server on DiffusionGemma | Apache-2.0 |
 | [tribev2](https://github.com/facebookresearch/tribev2) | This repository contains the code to train and evaluate TRIBE v2, a multimodal model for brain response prediction | Non-commercial |
+| [Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything | MIT |
 | [Xolotl](https://github.com/Indras-Mirror/Xolotl) | Xolotl (formerly Strata-DSV4.1): run DeepSeek-V4.1-Flash, all 552B, as a local coding agent on one gaming PC (RTX 4090 + 90 GB RAM) at up to ~27 tok/s, 512K context, October 1017 builds included… | MIT |
 
 ## Learning

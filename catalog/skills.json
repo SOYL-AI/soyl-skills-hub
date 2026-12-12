@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-12",
  "hub": "SOYL-AI/soyl-skills-hub",
  "sources": {
+  "ai-platforms/Luna-Translator": {
+   "category": "ai-platforms",
+   "repo": "Luna-Translator",
+   "url": "https://github.com/VUILabsAI/Luna-Translator",
+   "branch": "main",
+   "commit": "b9f7f356da1677d122b92a75b9997a06e224cf84",
+   "license": "Apache-2.0",
+   "skills": 0,
+   "added": "2026-12-12",
+   "description": "The world's fastest real-time speech-to-speech simultaneous interpreting product & open-source solution — fastest, most accurate, most scenario-ready across Web, iOS, macOS & Android (Luna API, OpenAI Realtime, Gemini Live).",
+   "stars": 7072,
+   "github_checked": "2026-12-12"
+  },
   "ai-platforms/MiroFish": {
    "category": "ai-platforms",
    "repo": "MiroFish",
@@ -54,6 +67,19 @@
    "stars": 91949,
    "github_checked": "2026-10-30"
   },
+  "ai-platforms/Unlimited-SVG": {
+   "category": "ai-platforms",
+   "repo": "Unlimited-SVG",
+   "url": "https://github.com/baidu/Unlimited-SVG",
+   "branch": "main",
+   "commit": "624abecb1aff00e837b436d81e6f4b600a27dfcc",
+   "license": "MIT",
+   "skills": 0,
+   "added": "2026-12-12",
+   "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+   "stars": 4943,
+   "github_checked": "2026-12-12"
+  },
   "ai-platforms/WeKnora": {
    "category": "ai-platforms",
    "repo": "WeKnora",
@@ -79,6 +105,19 @@
    "description": "Xolotl (formerly Strata-DSV4.1): run DeepSeek-V4.1-Flash, all 552B, as a local coding agent on one gaming PC (RTX 4090 + 90 GB RAM) at up to ~27 tok/s, 512K context, October 1017 builds included. Plus GLM-5.3-Flash and Qwen3.8. MoE experts tiered across VRAM, pinned RAM and NVMe; OpenAI + Anthropic API.",
    "stars": 406,
    "github_checked": "2026-10-30"
+  },
+  "ai-platforms/career-ops": {
+   "category": "ai-platforms",
+   "repo": "career-ops",
+   "url": "https://github.com/career-ops-hq/career-ops",
+   "branch": "main",
+   "commit": "d69e6c659045a50f4db22932f0c207f435115a3e",
+   "license": "MIT",
+   "skills": 1,
+   "added": "2026-12-12",
+   "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
+   "stars": 88076,
+   "github_checked": "2026-12-12"
   },
   "ai-platforms/company-brain": {
    "category": "ai-platforms",
@@ -573,6 +612,19 @@
    "stars": 6025,
    "github_checked": "2026-11-08"
   },
+  "creative-coding/sculta": {
+   "category": "creative-coding",
+   "repo": "sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "branch": "main",
+   "commit": "2e93b4429b7528057ef5319ae871569ea9100738",
+   "license": "GPL-3.0",
+   "skills": 1,
+   "added": "2026-12-12",
+   "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "stars": 19006,
+   "github_checked": "2026-12-12"
+  },
   "creative-coding/sketchbook": {
    "category": "creative-coding",
    "repo": "sketchbook",
@@ -636,6 +688,19 @@
    "description": "Open-source ThreeUI Community catalog with live interactive components and complete Community source.",
    "stars": 6938,
    "github_checked": "2026-10-30"
+  },
+  "creative-coding/vex": {
+   "category": "creative-coding",
+   "repo": "vex",
+   "url": "https://github.com/uilianks/vex",
+   "branch": "main",
+   "commit": "4f9d9c7ad01c8d617cb58786e1ee2de55b544178",
+   "license": "MIT",
+   "skills": 1,
+   "added": "2026-12-12",
+   "description": "2D vector game art as code: a DSL that exports SVG/PNG sprites, animations and atlases, with a live viewer. Inspired by claude-pxl.",
+   "stars": 75,
+   "github_checked": "2026-12-12"
   },
   "creative-coding/vgpu": {
    "category": "creative-coding",
@@ -713,6 +778,19 @@
    "description": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
    "stars": 578,
    "github_checked": "2026-11-21"
+  },
+  "design-skills/awesome-design-md": {
+   "category": "design-skills",
+   "repo": "awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "branch": "main",
+   "commit": "f263c872e7ca1d41581cfee762df0017ce9018cc",
+   "license": "MIT",
+   "skills": 0,
+   "added": "2026-12-12",
+   "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "stars": 139511,
+   "github_checked": "2026-12-12"
   },
   "design-skills/awwwards-3d": {
    "category": "design-skills",
@@ -805,6 +883,19 @@
    "stars": 62858,
    "github_checked": "2026-10-30"
   },
+  "design-skills/doop": {
+   "category": "design-skills",
+   "repo": "doop",
+   "url": "https://github.com/doop-design/doop",
+   "branch": "main",
+   "commit": "3ea788cc821ccdc91a8359e4e25fefba7b6f4646",
+   "license": "AGPL-3.0",
+   "skills": 2,
+   "added": "2026-12-12",
+   "description": "The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in.",
+   "stars": 2711,
+   "github_checked": "2026-12-12"
+  },
   "design-skills/emilkowalski-skills": {
    "category": "design-skills",
    "repo": "emilkowalski-skills",
@@ -856,6 +947,19 @@
    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
    "stars": 95064,
    "github_checked": "2026-10-30"
+  },
+  "design-skills/inkworks-skill": {
+   "category": "design-skills",
+   "repo": "inkworks-skill",
+   "url": "https://github.com/Moh4696/inkworks-skill",
+   "branch": "main",
+   "commit": "8769b7d4191088a94448294d7bd28ae84d34906c",
+   "license": "MIT",
+   "skills": 1,
+   "added": "2026-12-12",
+   "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+   "stars": 998,
+   "github_checked": "2026-12-12"
   },
   "design-skills/material-expressive-skill": {
    "category": "design-skills",
@@ -935,6 +1039,19 @@
    "stars": 142486,
    "github_checked": "2026-10-30"
   },
+  "design-skills/unparalleled-skillset": {
+   "category": "design-skills",
+   "repo": "unparalleled-skillset",
+   "url": "https://github.com/Phantom-Con-Artist/unparalleled-skillset",
+   "branch": "main",
+   "commit": "48caf5d8e6766fb1799e4c2dca9cd0c50a671840",
+   "license": "MIT",
+   "skills": 3,
+   "added": "2026-12-12",
+   "description": "Agent skills for bespoke websites and app UI: product-derived direction, no generic AI templates, and a Playwright screenshot review loop. Installs into Claude Code, Codex, Cursor, Copilot, Gemini and more via npx.",
+   "stars": 78,
+   "github_checked": "2026-12-12"
+  },
   "design-skills/unslop": {
    "category": "design-skills",
    "repo": "unslop",
@@ -947,6 +1064,19 @@
    "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
    "stars": 24903,
    "github_checked": "2026-12-02"
+  },
+  "design-skills/unslop-anything": {
+   "category": "design-skills",
+   "repo": "unslop-anything",
+   "url": "https://github.com/erkamyaman/unslop-anything",
+   "branch": "main",
+   "commit": "8d23bbf9f3dbe877ebd1f934147da6d534c17b06",
+   "license": "MIT",
+   "skills": 1,
+   "added": "2026-12-12",
+   "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+   "stars": 3667,
+   "github_checked": "2026-12-12"
   },
   "dev-workflow/DigUp": {
    "category": "dev-workflow",
@@ -1377,6 +1507,19 @@
    "stars": 306502,
    "github_checked": "2026-10-30"
   },
+  "dev-workflow/mcpfs": {
+   "category": "dev-workflow",
+   "repo": "mcpfs",
+   "url": "https://github.com/openai/mcpfs",
+   "branch": "main",
+   "commit": "48b359f59fb58b7d679594d42dadaa205fd2e62c",
+   "license": "Apache-2.0",
+   "skills": 0,
+   "added": "2026-12-12",
+   "description": "MCP Filesystem Tools",
+   "stars": 3849,
+   "github_checked": "2026-12-12"
+  },
   "dev-workflow/mise": {
    "category": "dev-workflow",
    "repo": "mise",
@@ -1389,6 +1532,19 @@
    "description": "dev tools, env vars, task runner",
    "stars": 35776,
    "github_checked": "2026-11-05"
+  },
+  "dev-workflow/obsidian-skills": {
+   "category": "dev-workflow",
+   "repo": "obsidian-skills",
+   "url": "https://github.com/obsidianmd/obsidian-skills",
+   "branch": "main",
+   "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+   "license": "MIT",
+   "skills": 7,
+   "added": "2026-12-12",
+   "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+   "stars": 58302,
+   "github_checked": "2026-12-12"
   },
   "dev-workflow/obsidian-wiki": {
    "category": "dev-workflow",
@@ -1467,6 +1623,19 @@
    "description": "let your agent control your phone",
    "stars": 6387,
    "github_checked": "2026-11-29"
+  },
+  "dev-workflow/planning-with-files": {
+   "category": "dev-workflow",
+   "repo": "planning-with-files",
+   "url": "https://github.com/OthmanAdi/planning-with-files",
+   "branch": "master",
+   "commit": "0873f1d4c7d64894ecf8cccf1e62b37af69a689d",
+   "license": "MIT",
+   "skills": 7,
+   "added": "2026-12-12",
+   "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
+   "stars": 28525,
+   "github_checked": "2026-12-12"
   },
   "dev-workflow/plannotator": {
    "category": "dev-workflow",
@@ -1987,6 +2156,19 @@
    "stars": 38569,
    "github_checked": "2026-10-30"
   },
+  "marketing-and-growth/claude-skills-llm-council": {
+   "category": "marketing-and-growth",
+   "repo": "claude-skills-llm-council",
+   "url": "https://github.com/aiwithremy/claude-skills-llm-council",
+   "branch": "main",
+   "commit": "55ee36e89e0f3f780099ac50332fbb3ec8d14738",
+   "license": "None",
+   "skills": 1,
+   "added": "2026-12-12",
+   "description": "LLM Council — a Claude Code skill that runs your decisions through 5 AI advisors with peer review",
+   "stars": 3577,
+   "github_checked": "2026-12-12"
+  },
   "marketing-and-growth/codex-first-customer-finder-skill": {
    "category": "marketing-and-growth",
    "repo": "codex-first-customer-finder-skill",
@@ -2298,6 +2480,19 @@
    "description": "Seven AI advisors (Bezos, Paul Graham, Hormozi, Gary Vee, Dan Martell, Gino Wickman, Buffett) debate your business decision in Claude Code, live around a table.",
    "stars": 1399,
    "github_checked": "2026-10-30"
+  },
+  "marketing-and-growth/seed-skill": {
+   "category": "marketing-and-growth",
+   "repo": "seed-skill",
+   "url": "https://github.com/Jakeschincariol/seed-skill",
+   "branch": "main",
+   "commit": "fde88957238bd3bc28e80e1fe0b252a64507b108",
+   "license": "MIT",
+   "skills": 11,
+   "added": "2026-12-12",
+   "description": "11 Claude skills that take your startup from idea to funded: competitor research, investor matching, a business plan, a pitch deck and a closer that books your investor calls.",
+   "stars": 397,
+   "github_checked": "2026-12-12"
   },
   "marketing-and-growth/seonaut": {
    "category": "marketing-and-growth",
@@ -3231,6 +3426,19 @@
    "stars": 2704,
    "github_checked": "2026-10-30"
   },
+  "video-and-motion/VoiceStudio": {
+   "category": "video-and-motion",
+   "repo": "VoiceStudio",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "branch": "main",
+   "commit": "394c4a1b042e26f55108076ff11ae0509835425a",
+   "license": "AGPL-3.0",
+   "skills": 4,
+   "added": "2026-12-12",
+   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "stars": 126350,
+   "github_checked": "2026-12-12"
+  },
   "video-and-motion/anything2explainer": {
    "category": "video-and-motion",
    "repo": "anything2explainer",
@@ -3606,6 +3814,19 @@
    "description": "A community-maintained Python framework for creating mathematical animations. ",
    "stars": 41989,
    "github_checked": "2026-10-30"
+  },
+  "video-and-motion/mimvox": {
+   "category": "video-and-motion",
+   "repo": "mimvox",
+   "url": "https://github.com/tarpetos/mimvox",
+   "branch": "master",
+   "commit": "f7ca67c1a8776b91ab4c8eb5d41dd79904511195",
+   "license": "PolyForm-Noncommercial",
+   "skills": 0,
+   "added": "2026-12-12",
+   "description": "Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version.",
+   "stars": 2083,
+   "github_checked": "2026-12-12"
   },
   "video-and-motion/mixamo-llm-mocap": {
    "category": "video-and-motion",
@@ -4023,6 +4244,18 @@
   }
  },
  "skills": [
+  {
+   "name": "career-ops",
+   "description": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/PDF, track applications, prepare for interviews, draft outreach/emails, or run any career-ops mode.",
+   "source": "ai-platforms/career-ops",
+   "upstream_path": "antigravity-directory/skills/career-ops",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/ai-platforms/career-ops/career-ops",
+   "added": "2026-12-12",
+   "bytes": 31032
+  },
   {
    "name": "agent-experience",
    "description": "Use when writing or changing a model-facing tool definition (name, description, parameter schema, or its system-prompt section), and when designing skills, context loading, or multi-step workflows, to make information discoverable and use context efficiently.",
@@ -6876,6 +7109,17 @@
    "bytes": 11393
   },
   {
+   "name": "sculta",
+   "description": "Create, modify, inspect, render, and export watertight 3D polyhedral models in milliseconds using Sculta (a ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D modeling engine). Use whenever a task involves 3D mesh/CAD generation, mechanical parts, gears, enclosures, brackets, threads, lofts, pipes, booleans, .glb/analytic B-Rep .step/.3mf/.stl/.obj/.blend export, 4-view .png studio previews, or dimensioned .svg engineering blueprints.",
+   "source": "creative-coding/sculta",
+   "upstream_path": ".",
+   "status": "link",
+   "reason": "Too big to copy here (17 MB)",
+   "license": "GPL-3.0",
+   "added": "2026-12-12",
+   "bytes": 16934822
+  },
+  {
    "name": "teardown",
    "description": "Build an interactive 3D simulator of a real machine or mechanism (an engine, a landing gear, a walking linkage, a pump, a gearbox) as one offline HTML page people can take apart, with live panels driven by the same model that moves the parts, a button for every subsystem, cutaways, camera views and an auto tour that hands control to the visitor; then record it frame by frame to a 60 fps video with a synced procedural score. Use when someone asks how a machine works, wants a \"visual explainer\", a \"simulator\", a \"cutaway\", an \"exploded view\" or an \"interactive 3D lesson\", or wants a 3D object shown working rather than described.",
    "source": "creative-coding/teardown",
@@ -6995,6 +7239,17 @@
    "license": "None",
    "added": "2026-10-29",
    "bytes": 14271
+  },
+  {
+   "name": "vex-vector-art",
+   "description": "Create 2D vector game assets (characters, enemies, items, icons, props, UI, backgrounds, scenes, animations, sprite atlases) with vex, a compact JavaScript DSL that exports SVG + PNG + atlas JSON and has a live drawing viewer. Use when asked to draw, design or iterate on vector / flat / cartoon-style game art.",
+   "source": "creative-coding/vex",
+   "upstream_path": ".",
+   "status": "link",
+   "reason": "Too big to copy here (35 MB)",
+   "license": "MIT",
+   "added": "2026-12-12",
+   "bytes": 34612746
   },
   {
    "name": "vgpu",
@@ -7170,6 +7425,30 @@
    "license": "MIT",
    "added": "2026-10-29",
    "bytes": 5175144
+  },
+  {
+   "name": "doop-design",
+   "description": "Create, inspect, and refine HTML designs on a shared Doop canvas. Use when the user asks to work in Doop, provides a Doop canvas URL, or asks to implement a design from a Doop canvas in their codebase.",
+   "source": "design-skills/doop",
+   "upstream_path": "cursor-plugin/skills/doop-design",
+   "status": "mirrored",
+   "reason": "",
+   "license": "AGPL-3.0",
+   "hub_path": "skills/design-skills/doop/doop-design",
+   "added": "2026-12-12",
+   "bytes": 2024
+  },
+  {
+   "name": "local-app",
+   "description": "Get the doop app running locally for the user to try a change in their own Chrome, seeded and signed in, several apps side by side (a branch next to main, dev or production build). Use when asked to \"spin up the app\", \"prepare the app so I can test\", \"run it locally for me\", \"let me try this change\", \"compare with main\", or before handing over a change that needs a manual look.",
+   "source": "design-skills/doop",
+   "upstream_path": ".claude/skills/local-app",
+   "status": "mirrored",
+   "reason": "",
+   "license": "AGPL-3.0",
+   "hub_path": "skills/design-skills/doop/local-app",
+   "added": "2026-12-12",
+   "bytes": 2851
   },
   {
    "name": "animate",
@@ -7615,6 +7894,18 @@
    "bytes": 2215187
   },
   {
+   "name": "inkworks",
+   "description": "Builds interactive 3D \"how it works\" explainer pages for any machine or mechanism (engines, pumps, locks, gearboxes, turbines, printers, hearts) in the Inkworks look, a white engineering drawing with ink-outlined three.js parts, numbered balloon labels and a cycle you can slow down, step, scrub and orbit. Two layouts, a full drafting sheet with instruments and a cycle chart, or a clean figure card with the model alone. You write one mechanism file of geometry, kinematics and words, the kit does the rest. Also records a frame-exact 60 fps walkthrough clip with a visible cursor and can add a code-synthesised sound track. Use for \"3D explainer of how X works\", \"interactive simulation of an engine\", \"animated cutaway\", \"inkworks\", \"drafting sheet\", \"blueprint style 3D page\", \"explain this mechanism in 3D\", or a clip of one for X or YouTube.",
+   "source": "design-skills/inkworks-skill",
+   "upstream_path": "skills/inkworks",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/design-skills/inkworks-skill/inkworks",
+   "added": "2026-12-12",
+   "bytes": 1567864
+  },
+  {
    "name": "material-expressive-skill",
    "description": "Design, implement, modernize, and review production interfaces with Material 3 and Material 3 Expressive. Use for Material Design tasks, expressive components, Material theming, motion, adaptive layouts, cross-platform Material mapping, and Material-focused accessibility reviews.",
    "source": "design-skills/material-expressive-skill",
@@ -7783,6 +8074,41 @@
    "bytes": 3652495
   },
   {
+   "name": "unparalleled",
+   "description": "Command router and creative direction for the Unparalleled design skills. Use when the user types /unparalleled <command> (upgrade, polish, audit, intent, brandkit, palette, copy, motion, brief, review) or asks to upgrade, polish or audit an existing website or interface, read the design intent of a brief, or build a brand kit. Routes new public websites to unparalleled-website and application screens to unparalleled-ui. Do NOT trigger for backend-only work.",
+   "source": "design-skills/unparalleled-skillset",
+   "upstream_path": ".agents/skills/unparalleled",
+   "status": "link",
+   "reason": "Too big to copy here (6 MB)",
+   "license": "MIT",
+   "added": "2026-12-12",
+   "bytes": 5554276
+  },
+  {
+   "name": "unparalleled-ui",
+   "description": "Designs, builds, redesigns and audits application interfaces people work in: dashboards, data tables, editors, forms, settings, inboxes, admin views and complex workflows. Triggers on app screens that look generic, templated, card-heavy or AI-made, on density, selection and edit continuity, empty/error/stale states, keyboard operation and data visualization inside a product. Do NOT trigger for public websites, landing pages or marketing stories (use unparalleled-website), backend-only work or copy-only edits.",
+   "source": "design-skills/unparalleled-skillset",
+   "upstream_path": ".agents/skills/unparalleled-ui",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/design-skills/unparalleled-skillset/unparalleled-ui",
+   "added": "2026-12-12",
+   "bytes": 414938
+  },
+  {
+   "name": "unparalleled-website",
+   "description": "Designs, builds, redesigns and audits public websites, landing pages, portfolios and immersive product stories, including 2D, 3D, scroll-driven and audio-synchronized motion work. Triggers on requests to make a page distinctive, award-level, premium, experimental or less templated, on hero and narrative composition, Three.js, Blender or Remotion site work, and on pages that look generic or AI-made. Do NOT trigger for application screens people work in (dashboards, tables, forms, settings, editors: use unparalleled-ui), backend-only work or copy-only edits.",
+   "source": "design-skills/unparalleled-skillset",
+   "upstream_path": ".agents/skills/unparalleled-website",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/design-skills/unparalleled-skillset/unparalleled-website",
+   "added": "2026-12-12",
+   "bytes": 429535
+  },
+  {
    "name": "unslop",
    "description": "Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a real hero visual with an image tool when one is available. Use when the user asks to unslop, polish, clean up or redesign a screen so it stops looking AI-generated, or when a UI shows the usual tells like purple gradients, glows, gradient text, emoji labels, \"New ✨\" badges, glossy blobs, uppercase tracked labels, pulsing elements or uneven spacing. Works on React, Tailwind, HTML and CSS, for dashboards, apps and landing pages.",
    "source": "design-skills/unslop",
@@ -7793,6 +8119,18 @@
    "hub_path": "skills/design-skills/unslop/unslop",
    "added": "2026-12-02",
    "bytes": 1448193
+  },
+  {
+   "name": "unslop-anything",
+   "description": "Find and fix AI-generated, vibe-coded, or template-looking UI and UX in mobile apps, web apps, and websites. Mobile - SwiftUI, UIKit, Jetpack Compose, React Native, Expo, Flutter, Ionic, Capacitor, Angular Native, NativeScript. Web - React, Next.js, Vue, Nuxt, Svelte, Astro, Angular, plain HTML and CSS, Tailwind. Use when an app or site looks generic or AI-made, a mobile app feels like a website in a phone, or when asked to review, audit, critique, polish, unslop, or make screens feel native or designed. Commands - review, treat, style, scan, chart, follow-up. Styles - material-you, ios-native, monochrome, editorial.",
+   "source": "design-skills/unslop-anything",
+   "upstream_path": "skills/unslop-anything",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/design-skills/unslop-anything/unslop-anything",
+   "added": "2026-12-12",
+   "bytes": 623874
   },
   {
    "name": "agent-recall",
@@ -11502,6 +11840,90 @@
    "bytes": 879
   },
   {
+   "name": "defuddle",
+   "description": "Extract clean Markdown from HTML pages with Defuddle CLI.",
+   "source": "dev-workflow/obsidian-skills",
+   "upstream_path": "plugins/obsidian/skills/defuddle",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/dev-workflow/obsidian-skills/defuddle",
+   "added": "2026-12-12",
+   "bytes": 1146
+  },
+  {
+   "name": "json-canvas",
+   "description": "Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps, flowcharts, or when the user mentions Canvas files in Obsidian.",
+   "source": "dev-workflow/obsidian-skills",
+   "upstream_path": "plugins/obsidian/skills/json-canvas",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/dev-workflow/obsidian-skills/json-canvas",
+   "added": "2026-12-12",
+   "bytes": 15806
+  },
+  {
+   "name": "knap",
+   "description": "Render Markdown from templates and structured data using Knap CLI. Use when the user asks to apply a Knap template, turn JSON or CSV data into notes, batch-generate Markdown files, or format Defuddle output into a note.",
+   "source": "dev-workflow/obsidian-skills",
+   "upstream_path": "plugins/obsidian/skills/knap",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/dev-workflow/obsidian-skills/knap",
+   "added": "2026-12-12",
+   "bytes": 4210
+  },
+  {
+   "name": "obsidian-bases",
+   "description": "Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of notes, or when the user mentions Bases, table views, card views, kanban boards, filters, or formulas in Obsidian.",
+   "source": "dev-workflow/obsidian-skills",
+   "upstream_path": "plugins/obsidian/skills/obsidian-bases",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/dev-workflow/obsidian-skills/obsidian-bases",
+   "added": "2026-12-12",
+   "bytes": 25433
+  },
+  {
+   "name": "obsidian-cli",
+   "description": "Interact with Obsidian vaults using the Obsidian CLI to read, create, search, and manage notes, tasks, properties, and more. Also supports plugin and theme development with commands to reload plugins, run JavaScript, capture errors, take screenshots, and inspect the DOM. Use when the user asks to interact with their Obsidian vault, manage notes, search vault content, perform vault operations from the command line, or develop and debug Obsidian plugins and themes.",
+   "source": "dev-workflow/obsidian-skills",
+   "upstream_path": "plugins/obsidian/skills/obsidian-cli",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/dev-workflow/obsidian-skills/obsidian-cli",
+   "added": "2026-12-12",
+   "bytes": 6553
+  },
+  {
+   "name": "obsidian-headless",
+   "description": "Sync and publish Obsidian vaults from the command line with Obsidian Headless (`ob`), without the desktop app. Use when the user wants to set up or run Obsidian Sync or Obsidian Publish on a server, in CI, or from a terminal, or change a vault's Sync or Publish settings.",
+   "source": "dev-workflow/obsidian-skills",
+   "upstream_path": "plugins/obsidian/skills/obsidian-headless",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/dev-workflow/obsidian-skills/obsidian-headless",
+   "added": "2026-12-12",
+   "bytes": 4689
+  },
+  {
+   "name": "obsidian-markdown",
+   "description": "Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or when the user mentions wikilinks, callouts, frontmatter, tags, embeds, or Obsidian notes.",
+   "source": "dev-workflow/obsidian-skills",
+   "upstream_path": "plugins/obsidian/skills/obsidian-markdown",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/dev-workflow/obsidian-skills/obsidian-markdown",
+   "added": "2026-12-12",
+   "bytes": 10073
+  },
+  {
    "name": "claude-history-ingest",
    "description": "Ingest Claude Code conversation/session history into Obsidian as distilled knowledge. Use for importing or mining past Claude sessions, .claude data, project/session history, or audit logs.",
    "source": "dev-workflow/obsidian-wiki",
@@ -12052,6 +12474,90 @@
    "hub_path": "skills/dev-workflow/phone-harness/phone-harness",
    "added": "2026-11-29",
    "bytes": 1511243
+  },
+  {
+   "name": "planning-with-files",
+   "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit session-catchup.py --metadata reads same-project local agent session records and emits aggregate counts only; --replay may emit bounded nonce-framed excerpts. Optional gated mode can request continuation only when the host supports it and never runs commands declared in Markdown. The skill has no network upload path. Use for research or work needing 5+ tool calls.",
+   "source": "dev-workflow/planning-with-files",
+   "upstream_path": "skills/planning-with-files",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/dev-workflow/planning-with-files/planning-with-files",
+   "added": "2026-12-12",
+   "bytes": 626343
+  },
+  {
+   "name": "planning-with-files-ar",
+   "description": "تخطيط مستمر قائم على الملفات لعمل وكلاء الذكاء الاصطناعي متعدد الخطوات. يحتفظ بملفات task_plan.md و findings.md و progress.md على القرص، وتحقن خطافات دورة الحياة سياق التخطيط المحدد للمشروع. تقرأ الاستعادة التلقائية ملفات تخطيط المشروع فقط. يمكن للأمر الصريح session-catchup.py --metadata فحص بيانات وصفية لجلسات الوكيل المحلية التابعة للمشروع نفسه، بينما قد يصدر --replay مقتطفات محدودة مؤطرة بقيمة nonce. يمكن للوضع المحكوم الاختياري طلب المتابعة فقط عندما يدعمه المضيف، ولا ينفذ أبدًا أوامر معلنة في Markdown. لا تتضمن المهارة مسارًا لرفع البيانات عبر الشبكة. تُستخدم للبحث أو العمل الذي يحتاج إلى 5 استدعاءات أدوات أو أكثر.",
+   "source": "dev-workflow/planning-with-files",
+   "upstream_path": "skills/i18n/planning-with-files-ar",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/dev-workflow/planning-with-files/planning-with-files-ar",
+   "added": "2026-12-12",
+   "bytes": 522184
+  },
+  {
+   "name": "planning-with-files-de",
+   "description": "Persistente dateibasierte Planung für mehrstufige Arbeit mit KI-Agenten. Hält task_plan.md, findings.md und progress.md auf dem Datenträger; Lebenszyklus-Hooks speisen ausgewählten Planungskontext des Projekts ein. Die automatische Wiederherstellung liest nur die Planungsdateien des Projekts. Nur ein ausdrücklicher Aufruf von session-catchup.py --metadata darf lokale Sitzungsmetadaten desselben Projekts prüfen; --replay darf begrenzte, nonce-gerahmte Auszüge ausgeben. Der optionale Gate-Modus kann nur bei Unterstützung durch den Host eine Fortsetzung anfordern und führt niemals in Markdown angegebene Befehle aus. Der Skill hat keinen Netzwerk-Uploadpfad. Verwenden für Forschung oder Arbeit mit mehr als 5 Tool-Aufrufen.",
+   "source": "dev-workflow/planning-with-files",
+   "upstream_path": "skills/i18n/planning-with-files-de",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/dev-workflow/planning-with-files/planning-with-files-de",
+   "added": "2026-12-12",
+   "bytes": 513543
+  },
+  {
+   "name": "planning-with-files-es",
+   "description": "Planificación persistente basada en archivos para tareas multipaso de agentes de IA. Mantiene task_plan.md, findings.md y progress.md en disco; los hooks del ciclo de vida inyectan contexto seleccionado de planificación del proyecto. La recuperación automática solo lee los archivos de planificación del proyecto. session-catchup.py --metadata, solicitado de forma explícita, puede inspeccionar metadatos locales de sesiones del mismo proyecto; --replay puede emitir extractos limitados y enmarcados con nonce. El modo con gate opcional solo puede solicitar que el host continúe si este lo admite y nunca ejecuta comandos declarados en Markdown. El skill no tiene ninguna ruta de carga por red. Úsalo para investigación o trabajo que requiera 5 o más llamadas a herramientas.",
+   "source": "dev-workflow/planning-with-files",
+   "upstream_path": "skills/i18n/planning-with-files-es",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/dev-workflow/planning-with-files/planning-with-files-es",
+   "added": "2026-12-12",
+   "bytes": 513815
+  },
+  {
+   "name": "planning-with-files-zh",
+   "description": "用于多步骤 AI 代理工作的持久化文件规划系统。将 task_plan.md、findings.md 和 progress.md 保存在磁盘上，生命周期钩子会注入选定的项目规划上下文。自动恢复只读取项目规划文件。只有显式运行 session-catchup.py --metadata 才会检查本机同项目的会话元数据；--replay 可输出有长度限制且由 nonce 框定的同项目摘录。可选门禁仅在宿主支持时请求继续，绝不执行 Markdown 中声明的命令。本技能没有网络上传路径。适用于研究或需要 5 次以上工具调用的工作。触发词：任务规划、项目计划、制定计划、分解任务、多步骤规划、进度跟踪、文件规划、帮我规划、拆解项目",
+   "source": "dev-workflow/planning-with-files",
+   "upstream_path": "skills/i18n/planning-with-files-zh",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/dev-workflow/planning-with-files/planning-with-files-zh",
+   "added": "2026-12-12",
+   "bytes": 518402
+  },
+  {
+   "name": "planning-with-files-zht",
+   "description": "用於多步驟 AI 代理工作的持久化檔案規劃。將 task_plan.md、findings.md 與 progress.md 保存在磁碟上，生命週期鉤子會注入選定的專案規劃內容。自動恢復只讀取專案規劃檔案；只有明確執行 session-catchup.py --metadata 才會檢查本機同一專案的代理工作階段中繼資料，--replay 則會輸出有界且以 nonce 框定的摘錄。選用的閘門模式只會在主機支援時要求繼續，而且絕不執行 Markdown 中宣告的命令。此技能沒有網路上傳路徑。適用於研究或需要超過 5 次工具呼叫的工作。觸發詞：任務規劃、專案計畫、制定計畫、分解任務、多步驟規劃、進度追蹤、檔案規劃、幫我規劃、拆解專案",
+   "source": "dev-workflow/planning-with-files",
+   "upstream_path": "skills/i18n/planning-with-files-zht",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/dev-workflow/planning-with-files/planning-with-files-zht",
+   "added": "2026-12-12",
+   "bytes": 508810
+  },
+  {
+   "name": "secure-planning-with-files",
+   "description": "Explicit Linux file-based planning for multi-step tasks. Maintains bounded untrusted Markdown notes under a selected plan ID without hooks, session-history replay, or automatic approval. Use only when explicitly enabled by the operator.",
+   "source": "dev-workflow/planning-with-files",
+   "upstream_path": "secure-planning/skill",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/dev-workflow/planning-with-files/secure-planning-with-files",
+   "added": "2026-12-12",
+   "bytes": 12448
   },
   {
    "name": "plannotator",
@@ -14775,6 +15281,17 @@
    "hub_path": "skills/marketing-and-growth/avoid-ai-writing/voice-preserving-rewriter",
    "added": "2026-10-29",
    "bytes": 7892
+  },
+  {
+   "name": "llm-council",
+   "description": "Run any question, idea, or decision through a council of 5 AI advisors who independently analyze it, peer-review each other anonymously, and synthesize a final verdict. Based on Karpathy's LLM Council methodology. MANDATORY TRIGGERS: 'council this', 'run the council', 'war room this', 'pressure-test this', 'stress-test this', 'debate this'. STRONG TRIGGERS (use when combined with a real decision or tradeoff): 'should I X or Y', 'which option', 'what would you do', 'is this the right move', 'validate this', 'get multiple perspectives', 'I can't decide', 'I'm torn between'. Do NOT trigger on simple yes/no questions, factual lookups, or casual 'should I' without a meaningful tradeoff (e.g. 'should I use markdown' is not a council question). DO trigger when the user presents a genuine decision with stakes, multiple options, and context that suggests they want it pressure-tested from multiple angles.",
+   "source": "marketing-and-growth/claude-skills-llm-council",
+   "upstream_path": ".",
+   "status": "link",
+   "reason": "No licence",
+   "license": "None",
+   "added": "2026-12-12",
+   "bytes": 20166
   },
   {
    "name": "first-customer-finder",
@@ -18096,6 +18613,138 @@
    "hub_path": "skills/marketing-and-growth/roast-room/roast-room",
    "added": "2026-10-29",
    "bytes": 1160815
+  },
+  {
+   "name": "seed-closer",
+   "description": "The Closer. Sends personalised outreach emails to investors, manages the conversations and keeps following up until an investor call is booked, and nothing leaves the user's inbox without their yes. Drafts one RFC 5322 .eml per investor from seed/investors.json and a template (a real personal line, the sender's real name and an opt-out line, generic lines refused), shows the batch, records the user's yes word for word, enforces a daily cap of 20, then Claude sends through the user's own Gmail connector where the Allow once card is a second check. Schedules follow-ups on +3 and +7 business days (3 touches at most, never after a reply), sorts replies into interested / question / not now / no / out of office, stops a thread for good on a no, an opt-out or a bounce, writes a valid .ics invite and shows the funnel. Reads seed/config.json and seed/investors.json, writes seed/pipeline.json, seed/outreach/ and seed/calls/. Use when the user says \"email the investors\", \"send the outreach\", \"follow up with everyone who hasn't replied\", \"who do I follow up with today\", \"sort my replies\", \"book the call\", \"send her an invite\", \"how is the raise going\", or after /seed-investors ranks the list.",
+   "source": "marketing-and-growth/seed-skill",
+   "upstream_path": "seed-closer",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/marketing-and-growth/seed-skill/seed-closer",
+   "added": "2026-12-12",
+   "bytes": 110489
+  },
+  {
+   "name": "seed-coach",
+   "description": "Pitch Coach. Rehearses the investor call with you: drills the hard questions investors ask (market, competition, traction, unit economics, team, why now, risks, the ask), tailored to your own numbers from the competitor scout, the financial model, the market size and the investor you are meeting (\"Rover has 515,771 ratings. Why will owners switch?\"), grades your written answers (a number, specifics, no hedging, under a minute spoken, answer first) and writes a 20-minute plan for a booked first call. Reads seed/competitors.json, model.json, market.json, investors.json, pipeline.json and calls/. Use when the user says \"prep me for the call\", \"practice my pitch\", \"what will investors ask\", \"drill me\", \"grade my answer\", \"mock investor\", \"call agenda\", or after /seed-closer books a call.",
+   "source": "marketing-and-growth/seed-skill",
+   "upstream_path": "seed-coach",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/marketing-and-growth/seed-skill/seed-coach",
+   "added": "2026-12-12",
+   "bytes": 40294
+  },
+  {
+   "name": "seed-dataroom",
+   "description": "Data Room Builder. Assembles the data room investors ask for and tells you what is missing. Lays out the nine standard folders (01 Company, 02 Pitch deck, 03 Financials, 04 Market, 05 Product, 06 Team, 07 Legal, 08 Cap table, 09 Customers), checks the files against a 25-item checklist (present, missing, or stale by the date in the file name or its last change), writes seed/dataroom/INDEX.md describing every file, and lists what to share before a term sheet and what only after one. Flags what must never be in a data room: passwords, keys, ID documents, raw customer lists. It never uploads or shares anything. Use when the user says \"build my data room\", \"what goes in a data room\", \"what am I missing for diligence\", \"the investor asked for the data room\", \"what can I share now\", \"make an index of my documents\", or after a /seed-closer call goes well or /seed-terms reads a term sheet.",
+   "source": "marketing-and-growth/seed-skill",
+   "upstream_path": "seed-dataroom",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/marketing-and-growth/seed-skill/seed-dataroom",
+   "added": "2026-12-12",
+   "bytes": 25855
+  },
+  {
+   "name": "seed-deck",
+   "description": "Pitch Deck Designer. Turns the business plan into a 10-slide pitch deck in the order investors expect: title, problem, solution, market, competition, business model, go-to-market, team, financials, the ask. Writes ONE self-contained 16:9 HTML file (inline CSS, no fonts or scripts from the web, arrow-key navigation, a print stylesheet that saves to PDF one slide a page) in your brand colours, with real charts drawn from your numbers. Lints it: 35 words or fewer a slide, one idea a slide, a use of funds that adds up to the raise, and every number on a slide traced to your plan, model, market or competitor files. Reads seed/plan.json, writes seed/deck.html. Use when the user says \"make my pitch deck\", \"turn the plan into a deck\", \"build the slides\", \"check my deck\", \"how many words a slide\", or after /seed-plan.",
+   "source": "marketing-and-growth/seed-skill",
+   "upstream_path": "seed-deck",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/marketing-and-growth/seed-skill/seed-deck",
+   "added": "2026-12-12",
+   "bytes": 50820
+  },
+  {
+   "name": "seed-investors",
+   "description": "Investor Finder. Researches the best investors for your idea from public sources only (the firm's own site, public profiles found through web search, SEC EDGAR Form D filings, the press) and ranks them by fit, 0 to 100, with the reasons and a source link on every row: stage, sectors, check size against your ask, geography, how recent their last relevant deal is, and a warm intro. Reads SEC Form D filings to see who in your space raised, how much and when. Writes seed/investors.json for the Closer and the Pitch Coach. Use when the user says \"find investors\", \"who should I pitch\", \"which VCs invest in pet tech\", \"build my investor list\", \"rank these investors\", \"who funded companies like mine\", \"Form D\", or after /seed-plan, before /seed-closer.",
+   "source": "marketing-and-growth/seed-skill",
+   "upstream_path": "seed-investors",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/marketing-and-growth/seed-skill/seed-investors",
+   "added": "2026-12-12",
+   "bytes": 57008
+  },
+  {
+   "name": "seed-market",
+   "description": "Market Sizer. Sizes your market the way investors check it: TAM top-down (population x share x spend a year), SAM bottom-up (customers you can reach x purchases a year x price) and SOM (the share of SAM you can win in N years, with a stated reason). Every input carries a source (a URL, a named publication, or an assumption said out loud), vague sources are refused, and it refuses any result that breaks SOM <= SAM <= TAM. Records sourced facts the deck quotes. Writes seed/market.json for the plan, the deck and the pitch coach. Use when the user says \"how big is my market\", \"TAM SAM SOM\", \"size the market\", \"market size slide\", \"is this market big enough\", or after /seed-scout, before /seed-model and /seed-plan.",
+   "source": "marketing-and-growth/seed-skill",
+   "upstream_path": "seed-market",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/marketing-and-growth/seed-skill/seed-market",
+   "added": "2026-12-12",
+   "bytes": 28040
+  },
+  {
+   "name": "seed-model",
+   "description": "Financial Modeler. Builds the 36-month financial model behind your raise: customers, orders, GMV, revenue (GMV x your take rate), contribution, payroll, marketing (new customers x CAC), opex, net and cash, month by month, then the numbers investors ask for: runway, the breakeven month, peak burn, revenue for years 1 to 3, and the unit economics (contribution per order, CAC payback, LTV:CAC). Checks that the use of funds adds up to the raise and exports a CSV. Reads seed/assumptions.json, writes seed/model.json for the business plan, the deck and the pitch coach. Use when the user says \"build my financial model\", \"how long will the money last\", \"what's my runway\", \"when do we break even\", \"3-year projections\", \"use of funds\", \"how much should I raise\", \"unit economics\", \"burn rate\", or before /seed-plan and /seed-deck.",
+   "source": "marketing-and-growth/seed-skill",
+   "upstream_path": "seed-model",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/marketing-and-growth/seed-skill/seed-model",
+   "added": "2026-12-12",
+   "bytes": 37617
+  },
+  {
+   "name": "seed-plan",
+   "description": "Business Planner. Turns your idea into a business plan investors can read: the nine sections (executive summary, problem, solution, market, competition, business model, go-to-market, financial plan, use of funds), written with you, with the numbers pulled from the other seed skills' files: TAM, SAM and SOM from seed/market.json, competitors' weak points from seed/competitors.json, revenue, breakeven and runway from seed/model.json. Computes the unit economics (take rate, contribution per order, CAC payback, LTV:CAC) and flags empty sections and numbers that disagree between files. Writes seed/config.json, seed/plan.json and seed/plan.md. Use when the user says \"turn my idea into a business plan\", \"write my business plan\", \"I have a startup idea\", \"help me plan my startup\", \"check my plan\", \"unit economics\", or before /seed-deck.",
+   "source": "marketing-and-growth/seed-skill",
+   "upstream_path": "seed-plan",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/marketing-and-growth/seed-skill/seed-plan",
+   "added": "2026-12-12",
+   "bytes": 51807
+  },
+  {
+   "name": "seed-scout",
+   "description": "Competitor Scout. Finds the weak points of your competitors in their own App Store reviews: searches the App Store for the apps people already use for your idea, reads up to the 500 most recent reviews of each, sorts the one- and two-star ones into themes (fees and pricing, cancellations and no-shows, support, bugs, trust and safety, payments and refunds, availability), and names each rival's weak point with the evidence (\"106 of 341 recent 1-2 star reviews mention fees\"). Writes seed/reviews/ and seed/competitors.json for the plan, the deck and the pitch coach. Use when the user says \"who are my competitors\", \"find my competitors' weak points\", \"what do people hate about Rover\", \"read their reviews\", \"scout the competition\", \"competitor research\", \"why do customers leave X\", or at the start of a raise, before /seed-market.",
+   "source": "marketing-and-growth/seed-skill",
+   "upstream_path": "seed-scout",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/marketing-and-growth/seed-skill/seed-scout",
+   "added": "2026-12-12",
+   "bytes": 42112
+  },
+  {
+   "name": "seed-terms",
+   "description": "Term Sheet Reader. Reads a SAFE or a term sheet in plain English, does the dilution math and flags the clauses to ask a lawyer about. Works out what a post-money SAFE owns at its cap and what it converts into at a priced round (cap price vs discount price, whichever is lower), builds a priced round's cap table with the option-pool shuffle (price per share, new shares, the pool top-up, the effective pre-money, everyone's dilution), and scans a pasted term sheet for the traps: liquidation preference over 1x, participating preferred, full ratchet, redemption, cumulative dividends, board control, operating vetoes, pay-to-play, drag-along, long no-shops, exploding deadlines, founder vesting resets, super pro rata and MFN, each with a severity and a question for the lawyer. Not legal advice. Writes seed/terms/ with --write. Use when the user says \"read this term sheet\", \"is this a good deal\", \"what does this SAFE mean\", \"how much do I own after\", \"how much dilution\", \"what's the option pool shuffle\", \"what is a post-money cap\", \"any red flags in this\", or when an investor sends terms after a /seed-closer call.",
+   "source": "marketing-and-growth/seed-skill",
+   "upstream_path": "seed-terms",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/marketing-and-growth/seed-skill/seed-terms",
+   "added": "2026-12-12",
+   "bytes": 53530
+  },
+  {
+   "name": "seed-updates",
+   "description": "Investor Updates. Writes the monthly investor update that keeps investors warm: a TL;DR, every metric with its month-over-month growth, highlights, lowlights, the asks, and the runway worked out from your cash and your average net burn. A short \"prospects\" version goes to warm investors who said \"not now\": the headline numbers, two highlights, the raise and an opt-out line, with no cash or runway. Reads seed/metrics.json (and seed/config.json for the founder and the raise), writes seed/updates/YYYY-MM.md. Never sends anything on its own. Use when the user says \"write my investor update\", \"monthly update\", \"update my investors\", \"keep investors warm\", \"follow up with investors who said not now\", \"what's my runway\", \"MoM growth\", or at the start of each month.",
+   "source": "marketing-and-growth/seed-skill",
+   "upstream_path": "seed-updates",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/marketing-and-growth/seed-skill/seed-updates",
+   "added": "2026-12-12",
+   "bytes": 32287
   },
   {
    "name": "slide-maker",
@@ -41862,6 +42511,54 @@
    "hub_path": "skills/video-and-motion/video-use/video-use",
    "added": "2026-10-29",
    "bytes": 779861
+  },
+  {
+   "name": "fastapi-python",
+   "description": "Expert in FastAPI Python development with best practices for APIs and async operations",
+   "source": "video-and-motion/VoiceStudio",
+   "upstream_path": ".agents/skills/fastapi-python",
+   "status": "mirrored",
+   "reason": "",
+   "license": "AGPL-3.0",
+   "hub_path": "skills/video-and-motion/VoiceStudio/fastapi-python",
+   "added": "2026-12-12",
+   "bytes": 2555
+  },
+  {
+   "name": "vite",
+   "description": "Expert guidance for Vite development with modern build tooling, HMR, framework integrations, and performance optimization",
+   "source": "video-and-motion/VoiceStudio",
+   "upstream_path": ".agents/skills/vite",
+   "status": "mirrored",
+   "reason": "",
+   "license": "AGPL-3.0",
+   "hub_path": "skills/video-and-motion/VoiceStudio/vite",
+   "added": "2026-12-12",
+   "bytes": 7097
+  },
+  {
+   "name": "voicestudio",
+   "description": "Generate local speech with saved or designed voices, transcribe audio, and automate dubbing or narration workflows through VoiceStudio's REST API or MCP server. Use when the user wants to work with VoiceStudio audio or connect it to an agent or automation.",
+   "source": "video-and-motion/VoiceStudio",
+   "upstream_path": "skills/voicestudio",
+   "status": "mirrored",
+   "reason": "",
+   "license": "AGPL-3.0",
+   "hub_path": "skills/video-and-motion/VoiceStudio/voicestudio",
+   "added": "2026-12-12",
+   "bytes": 6522
+  },
+  {
+   "name": "voicestudio-maintainer",
+   "description": "Triage GitHub issues, review contributor pull requests, diagnose CI, and prepare explicitly requested releases for VoiceStudio's Electron desktop app and Python backend. Use for repository maintenance work, not ordinary VoiceStudio audio generation.",
+   "source": "video-and-motion/VoiceStudio",
+   "upstream_path": "skills/voicestudio-maintainer",
+   "status": "mirrored",
+   "reason": "",
+   "license": "AGPL-3.0",
+   "hub_path": "skills/video-and-motion/VoiceStudio/voicestudio-maintainer",
+   "added": "2026-12-12",
+   "bytes": 5778
   },
   {
    "name": "vox-explainer",

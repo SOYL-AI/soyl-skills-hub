@@ -2,7 +2,7 @@
 
 Planning, testing, debugging, code review, memory and shipping.
 
-554 skills here and 15 linked to their source, from 38 projects. [All categories](../CATALOG.md)
+568 skills here and 15 linked to their source, from 40 projects. [All categories](../CATALOG.md)
 
 **To install a skill**, open it, copy the address from your browser and run `npx skills add <that address> -g -a claude-code`. More ways in [How to install](../README.md#install-a-skill). Skills marked ↗ live in their own repos: install them from there.
 
@@ -373,6 +373,38 @@ Ghost Security's collection of AppSec skills for AI coding agents
 | [ghost-scan-deps](../skills/dev-workflow/ghostsecurity-skills/ghost-scan-deps/) | Ghost Security - Software Composition Analysis (SCA) scanner. Scans dependency lockfiles for known vulnerabilities, identifies CVEs, and generates findings with severity… |
 | [ghost-scan-secrets](../skills/dev-workflow/ghostsecurity-skills/ghost-scan-secrets/) | Ghost Security - Secrets and credentials scanner. Scans codebase for leaked API keys, tokens, passwords, and sensitive data. Detects hardcoded secrets and generates… |
 | [ghost-validate](../skills/dev-workflow/ghostsecurity-skills/ghost-validate/) | This skill should be used when the user asks to "validate a finding", "check if a vulnerability is real", "triage a security finding", "confirm a vulnerability"… |
+
+## obsidian-skills
+
+[obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) · MIT · ★ 58.3k · 7 here
+
+Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
+
+| Skill | What it does |
+|---|---|
+| [defuddle](../skills/dev-workflow/obsidian-skills/defuddle/) | Extract clean Markdown from HTML pages with Defuddle CLI. |
+| [json-canvas](../skills/dev-workflow/obsidian-skills/json-canvas/) | Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps… |
+| [knap](../skills/dev-workflow/obsidian-skills/knap/) | Render Markdown from templates and structured data using Knap CLI. Use when the user asks to apply a Knap template, turn JSON or CSV data into notes, batch-generate… |
+| [obsidian-bases](../skills/dev-workflow/obsidian-skills/obsidian-bases/) | Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of notes, or… |
+| [obsidian-cli](../skills/dev-workflow/obsidian-skills/obsidian-cli/) | Interact with Obsidian vaults using the Obsidian CLI to read, create, search, and manage notes, tasks, properties, and more. Also supports plugin and theme development… |
+| [obsidian-headless](../skills/dev-workflow/obsidian-skills/obsidian-headless/) | Sync and publish Obsidian vaults from the command line with Obsidian Headless (`ob`), without the desktop app. Use when the user wants to set up or run Obsidian Sync or… |
+| [obsidian-markdown](../skills/dev-workflow/obsidian-skills/obsidian-markdown/) | Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian… |
+
+## planning-with-files
+
+[OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) · MIT · ★ 28.5k · 7 here
+
+Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.
+
+| Skill | What it does |
+|---|---|
+| [planning-with-files](../skills/dev-workflow/planning-with-files/planning-with-files/) | Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning… |
+| [planning-with-files-ar](../skills/dev-workflow/planning-with-files/planning-with-files-ar/) | تخطيط مستمر قائم على الملفات لعمل وكلاء الذكاء الاصطناعي متعدد الخطوات. يحتفظ بملفات task_plan.md و findings.md و progress.md على القرص، وتحقن خطافات دورة الحياة سياق… |
+| [planning-with-files-de](../skills/dev-workflow/planning-with-files/planning-with-files-de/) | Persistente dateibasierte Planung für mehrstufige Arbeit mit KI-Agenten. Hält task_plan.md, findings.md und progress.md auf dem Datenträger; Lebenszyklus-Hooks speisen… |
+| [planning-with-files-es](../skills/dev-workflow/planning-with-files/planning-with-files-es/) | Planificación persistente basada en archivos para tareas multipaso de agentes de IA. Mantiene task_plan.md, findings.md y progress.md en disco; los hooks del ciclo de… |
+| [planning-with-files-zh](../skills/dev-workflow/planning-with-files/planning-with-files-zh/) | 用于多步骤 AI 代理工作的持久化文件规划系统。将 task_plan.md、findings.md 和 progress.md 保存在磁盘上，生命周期钩子会注入选定的项目规划上下文。自动恢复只读取项目规划文件。只有显式运行 session-catchup.py --metadata 才会检查本机同项目的会话元数据；--replay… |
+| [planning-with-files-zht](../skills/dev-workflow/planning-with-files/planning-with-files-zht/) | 用於多步驟 AI 代理工作的持久化檔案規劃。將 task_plan.md、findings.md 與 progress.md 保存在磁碟上，生命週期鉤子會注入選定的專案規劃內容。自動恢復只讀取專案規劃檔案；只有明確執行 session-catchup.py --metadata… |
+| [secure-planning-with-files](../skills/dev-workflow/planning-with-files/secure-planning-with-files/) | Explicit Linux file-based planning for multi-step tasks. Maintains bounded untrusted Markdown notes under a selected plan ID without hooks, session-history replay, or… |
 
 ## cc-safety-net
 

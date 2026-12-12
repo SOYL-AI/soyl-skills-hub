@@ -2,7 +2,7 @@
 
 Skills that ship with agent frameworks, RAG systems and model tooling.
 
-187 skills here and 35 linked to their source, from 12 projects. [All categories](../CATALOG.md)
+188 skills here and 35 linked to their source, from 13 projects. [All categories](../CATALOG.md)
 
 **To install a skill**, open it, copy the address from your browser and run `npx skills add <that address> -g -a claude-code`. More ways in [How to install](../README.md#install-a-skill). Skills marked ↗ live in their own repos: install them from there.
 
@@ -283,6 +283,16 @@ Turn any PDF or image document into structured data for your AI. A powerful, lig
 |---|---|
 | [paddleocr-doc-parsing](../skills/ai-platforms/PaddleOCR/paddleocr-doc-parsing/) | Use this skill to extract structured Markdown/JSON from PDFs and document images—tables with cell-level precision, formulas as LaTeX, figures, seals, charts… |
 | [paddleocr-text-recognition](../skills/ai-platforms/PaddleOCR/paddleocr-text-recognition/) | Use this skill whenever the user wants text extracted from images, photos, scans, screenshots, or scanned PDFs. Returns exact machine-readable strings with line-level… |
+
+## career-ops
+
+[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) · MIT · ★ 88.1k · 1 here
+
+Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex…
+
+| Skill | What it does |
+|---|---|
+| [career-ops](../skills/ai-platforms/career-ops/career-ops/) | Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals… |
 
 ## dspy
 

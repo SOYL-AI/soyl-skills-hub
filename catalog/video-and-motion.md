@@ -2,7 +2,7 @@
 
 Reels, explainers, motion graphics, captions and editing video with code.
 
-235 skills here and 38 linked to their source, from 38 projects. [All categories](../CATALOG.md)
+239 skills here and 38 linked to their source, from 39 projects. [All categories](../CATALOG.md)
 
 **To install a skill**, open it, copy the address from your browser and run `npx skills add <that address> -g -a claude-code`. More ways in [How to install](../README.md#install-a-skill). Skills marked ↗ live in their own repos: install them from there.
 
@@ -244,6 +244,19 @@ Agent skills that turn a song and its lyrics into a hand-painted watercolour mus
 | [paint-mv-animate](../skills/video-and-motion/paint-mv-skills/paint-mv-animate/) | Paints one chapter (src/ch/cNN_name.js) of a paint-mv music video in the PDoomVideo style: watercolour-and-ink frames drawn with p5.brush, the song's own characters… |
 | [paint-mv-render](../skills/video-and-motion/paint-mv-skills/paint-mv-render/) | Checks and renders a paint-mv music video with its render.mjs (Puppeteer drives studio.html in headless Chrome, ffmpeg encodes): contact sheets and stills for visual… |
 | [paint-mv-storyboard](../skills/video-and-motion/paint-mv-skills/paint-mv-storyboard/) | Writes STORYBOARD.md for a paint-mv music video the way the PDoomVideo storyboard was written, with everything specific taken from the song's own lyrics: a concept with… |
+
+## VoiceStudio
+
+[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) · AGPL-3.0 · ★ 126.3k · 4 here
+
+VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+
+| Skill | What it does |
+|---|---|
+| [fastapi-python](../skills/video-and-motion/VoiceStudio/fastapi-python/) | Expert in FastAPI Python development with best practices for APIs and async operations |
+| [vite](../skills/video-and-motion/VoiceStudio/vite/) | Expert guidance for Vite development with modern build tooling, HMR, framework integrations, and performance optimization |
+| [voicestudio](../skills/video-and-motion/VoiceStudio/voicestudio/) | Generate local speech with saved or designed voices, transcribe audio, and automate dubbing or narration workflows through VoiceStudio's REST API or MCP server. Use when… |
+| [voicestudio-maintainer](../skills/video-and-motion/VoiceStudio/voicestudio-maintainer/) | Triage GitHub issues, review contributor pull requests, diagnose CI, and prepare explicitly requested releases for VoiceStudio's Electron desktop app and Python backend… |
 
 ## gl-transitions
 

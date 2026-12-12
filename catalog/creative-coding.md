@@ -2,7 +2,7 @@
 
 three.js, WebGPU, shaders and 3D on the web.
 
-7 skills here and 12 linked to their source, from 7 projects. [All categories](../CATALOG.md)
+7 skills here and 14 linked to their source, from 9 projects. [All categories](../CATALOG.md)
 
 **To install a skill**, open it, copy the address from your browser and run `npx skills add <that address> -g -a claude-code`. More ways in [How to install](../README.md#install-a-skill). Skills marked ↗ live in their own repos: install them from there.
 
@@ -57,6 +57,16 @@ Rebuild the object in a reference image as a code-only, procedural, quality-gate
 |---|---|
 | [pxl-pixel-art ↗](https://github.com/augusto-scarvalho/claude-pxl) | Creates pixel art (game sprites, characters, animations, items, icons, tiles and tilesets, scenes, sprite sheets) with pxl, a compact JavaScript DSL that renders PNGs… *(Too big to copy here (64 MB): install it from the source.)* |
 
+## sculta
+
+[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) · GPL-3.0 · ★ 19k · 1 linked
+
+A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+
+| Skill | What it does |
+|---|---|
+| [sculta ↗](https://github.com/wrong-nebula/sculta) | Create, modify, inspect, render, and export watertight 3D polyhedral models in milliseconds using Sculta (a ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D modeling… *(Too big to copy here (17 MB): install it from the source.)* |
+
 ## teardown
 
 [elvarofficial/teardown](https://github.com/elvarofficial/teardown) · MIT · ★ 2.6k · 1 linked
@@ -83,3 +93,13 @@ A Claude Code skill that turns any machine into a 3D simulator you can take apar
 | [threejs-postprocessing ↗](https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-postprocessing) | Three.js post-processing - EffectComposer, bloom, DOF, screen effects. Use when adding visual effects, color grading, blur, glow, or creating custom screen-space shaders. *(No licence: install it from the source.)* |
 | [threejs-shaders ↗](https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-shaders) | Three.js shaders - GLSL, ShaderMaterial, uniforms, custom effects. Use when creating custom visual effects, modifying vertices, writing fragment shaders, or extending… *(No licence: install it from the source.)* |
 | [threejs-textures ↗](https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-textures) | Three.js textures - texture types, UV mapping, environment maps, texture settings. Use when working with images, UV coordinates, cubemaps, HDR environments, or texture… *(No licence: install it from the source.)* |
+
+## vex
+
+[uilianks/vex](https://github.com/uilianks/vex) · MIT · ★ 75 · 1 linked
+
+2D vector game art as code: a DSL that exports SVG/PNG sprites, animations and atlases, with a live viewer. Inspired by claude-pxl.
+
+| Skill | What it does |
+|---|---|
+| [vex-vector-art ↗](https://github.com/uilianks/vex) | Create 2D vector game assets (characters, enemies, items, icons, props, UI, backgrounds, scenes, animations, sprite atlases) with vex, a compact JavaScript DSL that… *(Too big to copy here (35 MB): install it from the source.)* |

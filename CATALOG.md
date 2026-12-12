@@ -1,18 +1,18 @@
 # Catalog
 
-2265 skills you can install from this repo, and 1008 more listed with a link to their source, from 178 projects. Updated 2026-12-02.
+2301 skills you can install from this repo, and 1012 more listed with a link to their source, from 190 projects. Updated 2026-12-12.
 
 | Category | Here | Linked | What's in it |
 |---|---:|---:|---|
-| [Video and motion](catalog/video-and-motion.md) | 235 | 38 | Reels, explainers, motion graphics, captions and editing video with code. |
-| [Design](catalog/design-skills.md) | 58 | 6 | Taste, layout, type, colour, design systems, critique and studying great sites. |
+| [Video and motion](catalog/video-and-motion.md) | 239 | 38 | Reels, explainers, motion graphics, captions and editing video with code. |
+| [Design](catalog/design-skills.md) | 64 | 7 | Taste, layout, type, colour, design systems, critique and studying great sites. |
 | [Web animation](catalog/web-animation.md) | 34 | 1 | GSAP, scroll-driven motion and animation for websites. |
-| [Creative coding](catalog/creative-coding.md) | 7 | 12 | three.js, WebGPU, shaders and 3D on the web. |
+| [Creative coding](catalog/creative-coding.md) | 7 | 14 | three.js, WebGPU, shaders and 3D on the web. |
 | [UI components](catalog/ui-components.md) | 31 | 8 | Component libraries, icons and interface kits. |
-| [Marketing and growth](catalog/marketing-and-growth.md) | 282 | 16 | Copy, SEO, ads, launches, email, social media and sales. |
+| [Marketing and growth](catalog/marketing-and-growth.md) | 293 | 17 | Copy, SEO, ads, launches, email, social media and sales. |
 | [Research and scraping](catalog/research-and-scraping.md) | 129 | 8 | Web and paper research, notebooks, scraping and second brains. |
-| [Developer workflow](catalog/dev-workflow.md) | 554 | 15 | Planning, testing, debugging, code review, memory and shipping. |
-| [AI platforms](catalog/ai-platforms.md) | 187 | 35 | Skills that ship with agent frameworks, RAG systems and model tooling. |
+| [Developer workflow](catalog/dev-workflow.md) | 568 | 15 | Planning, testing, debugging, code review, memory and shipping. |
+| [AI platforms](catalog/ai-platforms.md) | 188 | 35 | Skills that ship with agent frameworks, RAG systems and model tooling. |
 | [Learning](catalog/learning.md) | 6 | 1 | Skills from courses and tutorials on agents and AI. |
 | [Sound](catalog/sound-effects.md) | 13 | 2 | Sound effects and interface audio. |
 | [Big collections](catalog/skill-collections.md) | 719 | 862 | Large packs that cover many topics at once. |
@@ -28,48 +28,48 @@
 
 | Skill | Category | Added |
 |---|---|---|
-| [stick-scene ↗](https://github.com/nilbuild/stick-scene) | Web animation | 2026-12-02 |
-| [papercraft ↗](https://github.com/xikhar/papercraft/tree/main/skills/papercraft) | Video and motion | 2026-12-02 |
-| [make-the-film](skills/video-and-motion/make-the-film/make-the-film/) | Video and motion | 2026-12-02 |
-| [unslop](skills/design-skills/unslop/unslop/) | Design | 2026-12-02 |
-| [material-expressive-skill](skills/design-skills/material-expressive-skill/material-expressive-skill/) | Design | 2026-12-02 |
-| [brag-slim](skills/video-and-motion/brag/brag-slim/) | Video and motion | 2026-11-29 |
-| [brag ↗](https://github.com/latent-spaces/brag/tree/main/skills/brag) | Video and motion | 2026-11-29 |
-| [grokbot-webhook ↗](https://github.com/Eriice/grokbot-webhook-skill/tree/main/skills/grokbot-webhook) | Research and scraping | 2026-11-29 |
-| [validate-idea ↗](https://github.com/slavingia/skills/tree/main/skills/validate-idea) | Marketing and growth | 2026-11-29 |
-| [processize ↗](https://github.com/slavingia/skills/tree/main/skills/processize) | Marketing and growth | 2026-11-29 |
-| [pricing ↗](https://github.com/slavingia/skills/tree/main/skills/pricing) | Marketing and growth | 2026-11-29 |
-| [mvp ↗](https://github.com/slavingia/skills/tree/main/skills/mvp) | Marketing and growth | 2026-11-29 |
-| [minimalist-review ↗](https://github.com/slavingia/skills/tree/main/skills/minimalist-review) | Marketing and growth | 2026-11-29 |
-| [marketing-plan ↗](https://github.com/slavingia/skills/tree/main/skills/marketing-plan) | Marketing and growth | 2026-11-29 |
-| [grow-sustainably ↗](https://github.com/slavingia/skills/tree/main/skills/grow-sustainably) | Marketing and growth | 2026-11-29 |
-| [first-customers ↗](https://github.com/slavingia/skills/tree/main/skills/first-customers) | Marketing and growth | 2026-11-29 |
-| [find-community ↗](https://github.com/slavingia/skills/tree/main/skills/find-community) | Marketing and growth | 2026-11-29 |
-| [company-values ↗](https://github.com/slavingia/skills/tree/main/skills/company-values) | Marketing and growth | 2026-11-29 |
-| [phone-harness](skills/dev-workflow/phone-harness/phone-harness/) | Developer workflow | 2026-11-29 |
-| [i-have-adhd](skills/dev-workflow/i-have-adhd/i-have-adhd/) | Developer workflow | 2026-11-29 |
-| [agent-recall](skills/dev-workflow/agent-recall/agent-recall/) | Developer workflow | 2026-11-29 |
-| [text-analyzer](skills/dev-workflow/SkillEvaluator/text-analyzer/) | Developer workflow | 2026-11-29 |
-| [task-list](skills/dev-workflow/SkillEvaluator/task-list/) | Developer workflow | 2026-11-29 |
-| [skillevaluator](skills/dev-workflow/SkillEvaluator/skillevaluator/) | Developer workflow | 2026-11-29 |
-| [create-custom-grader](skills/dev-workflow/SkillEvaluator/create-custom-grader/) | Developer workflow | 2026-11-29 |
-| [calculator](skills/dev-workflow/SkillEvaluator/calculator/) | Developer workflow | 2026-11-29 |
-| [api-caller](skills/dev-workflow/SkillEvaluator/api-caller/) | Developer workflow | 2026-11-29 |
-| [search](skills/design-skills/mobbin-skills/search/) | Design | 2026-11-29 |
-| [redesign-screen](skills/design-skills/mobbin-skills/redesign-screen/) | Design | 2026-11-29 |
-| [plain-writing](skills/design-skills/mobbin-skills/plain-writing/) | Design | 2026-11-29 |
-| [best-practices](skills/design-skills/mobbin-skills/best-practices/) | Design | 2026-11-29 |
-| [render-crucible-media](skills/creative-coding/crucible/render-crucible-media/) | Creative coding | 2026-11-29 |
-| [build-crucible-scene](skills/creative-coding/crucible/build-crucible-scene/) | Creative coding | 2026-11-29 |
-| [yesterday](skills/ai-platforms/munder-difflin/yesterday/) | AI platforms | 2026-11-29 |
-| [today](skills/ai-platforms/munder-difflin/today/) | AI platforms | 2026-11-29 |
-| [thisYear](skills/ai-platforms/munder-difflin/thisyear/) | AI platforms | 2026-11-29 |
-| [thisWeek](skills/ai-platforms/munder-difflin/thisweek/) | AI platforms | 2026-11-29 |
-| [thisQuarter](skills/ai-platforms/munder-difflin/thisquarter/) | AI platforms | 2026-11-29 |
-| [thisMonth](skills/ai-platforms/munder-difflin/thismonth/) | AI platforms | 2026-11-29 |
-| [temporal](skills/ai-platforms/munder-difflin/temporal/) | AI platforms | 2026-11-29 |
+| [voicestudio-maintainer](skills/video-and-motion/VoiceStudio/voicestudio-maintainer/) | Video and motion | 2026-12-12 |
+| [voicestudio](skills/video-and-motion/VoiceStudio/voicestudio/) | Video and motion | 2026-12-12 |
+| [vite](skills/video-and-motion/VoiceStudio/vite/) | Video and motion | 2026-12-12 |
+| [fastapi-python](skills/video-and-motion/VoiceStudio/fastapi-python/) | Video and motion | 2026-12-12 |
+| [seed-updates](skills/marketing-and-growth/seed-skill/seed-updates/) | Marketing and growth | 2026-12-12 |
+| [seed-terms](skills/marketing-and-growth/seed-skill/seed-terms/) | Marketing and growth | 2026-12-12 |
+| [seed-scout](skills/marketing-and-growth/seed-skill/seed-scout/) | Marketing and growth | 2026-12-12 |
+| [seed-plan](skills/marketing-and-growth/seed-skill/seed-plan/) | Marketing and growth | 2026-12-12 |
+| [seed-model](skills/marketing-and-growth/seed-skill/seed-model/) | Marketing and growth | 2026-12-12 |
+| [seed-market](skills/marketing-and-growth/seed-skill/seed-market/) | Marketing and growth | 2026-12-12 |
+| [seed-investors](skills/marketing-and-growth/seed-skill/seed-investors/) | Marketing and growth | 2026-12-12 |
+| [seed-deck](skills/marketing-and-growth/seed-skill/seed-deck/) | Marketing and growth | 2026-12-12 |
+| [seed-dataroom](skills/marketing-and-growth/seed-skill/seed-dataroom/) | Marketing and growth | 2026-12-12 |
+| [seed-coach](skills/marketing-and-growth/seed-skill/seed-coach/) | Marketing and growth | 2026-12-12 |
+| [seed-closer](skills/marketing-and-growth/seed-skill/seed-closer/) | Marketing and growth | 2026-12-12 |
+| [llm-council ↗](https://github.com/aiwithremy/claude-skills-llm-council) | Marketing and growth | 2026-12-12 |
+| [secure-planning-with-files](skills/dev-workflow/planning-with-files/secure-planning-with-files/) | Developer workflow | 2026-12-12 |
+| [planning-with-files-zht](skills/dev-workflow/planning-with-files/planning-with-files-zht/) | Developer workflow | 2026-12-12 |
+| [planning-with-files-zh](skills/dev-workflow/planning-with-files/planning-with-files-zh/) | Developer workflow | 2026-12-12 |
+| [planning-with-files-es](skills/dev-workflow/planning-with-files/planning-with-files-es/) | Developer workflow | 2026-12-12 |
+| [planning-with-files-de](skills/dev-workflow/planning-with-files/planning-with-files-de/) | Developer workflow | 2026-12-12 |
+| [planning-with-files-ar](skills/dev-workflow/planning-with-files/planning-with-files-ar/) | Developer workflow | 2026-12-12 |
+| [planning-with-files](skills/dev-workflow/planning-with-files/planning-with-files/) | Developer workflow | 2026-12-12 |
+| [obsidian-markdown](skills/dev-workflow/obsidian-skills/obsidian-markdown/) | Developer workflow | 2026-12-12 |
+| [obsidian-headless](skills/dev-workflow/obsidian-skills/obsidian-headless/) | Developer workflow | 2026-12-12 |
+| [obsidian-cli](skills/dev-workflow/obsidian-skills/obsidian-cli/) | Developer workflow | 2026-12-12 |
+| [obsidian-bases](skills/dev-workflow/obsidian-skills/obsidian-bases/) | Developer workflow | 2026-12-12 |
+| [knap](skills/dev-workflow/obsidian-skills/knap/) | Developer workflow | 2026-12-12 |
+| [json-canvas](skills/dev-workflow/obsidian-skills/json-canvas/) | Developer workflow | 2026-12-12 |
+| [defuddle](skills/dev-workflow/obsidian-skills/defuddle/) | Developer workflow | 2026-12-12 |
+| [unslop-anything](skills/design-skills/unslop-anything/unslop-anything/) | Design | 2026-12-12 |
+| [unparalleled-website](skills/design-skills/unparalleled-skillset/unparalleled-website/) | Design | 2026-12-12 |
+| [unparalleled-ui](skills/design-skills/unparalleled-skillset/unparalleled-ui/) | Design | 2026-12-12 |
+| [unparalleled ↗](https://github.com/Phantom-Con-Artist/unparalleled-skillset/tree/main/.agents/skills/unparalleled) | Design | 2026-12-12 |
+| [inkworks](skills/design-skills/inkworks-skill/inkworks/) | Design | 2026-12-12 |
+| [local-app](skills/design-skills/doop/local-app/) | Design | 2026-12-12 |
+| [doop-design](skills/design-skills/doop/doop-design/) | Design | 2026-12-12 |
+| [vex-vector-art ↗](https://github.com/uilianks/vex) | Creative coding | 2026-12-12 |
+| [sculta ↗](https://github.com/wrong-nebula/sculta) | Creative coding | 2026-12-12 |
+| [career-ops](skills/ai-platforms/career-ops/career-ops/) | AI platforms | 2026-12-12 |
 
 ## More
 
-- [Libraries and resources](catalog/resources.md): 132 libraries, lists and tools that aren't skills.
+- [Libraries and resources](catalog/resources.md): 137 libraries, lists and tools that aren't skills.
 - [catalog/skills.json](catalog/skills.json): everything above as data.
