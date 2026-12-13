@@ -1507,6 +1507,19 @@
    "stars": 62960,
    "github_checked": "2026-11-29"
   },
+  "dev-workflow/launch-ready": {
+   "category": "dev-workflow",
+   "repo": "launch-ready",
+   "url": "https://github.com/Ansh-Vortex/launch-ready",
+   "branch": "main",
+   "commit": "942aaaebbe6e50e4307790decfe6f7359c8aaca5",
+   "license": "MIT",
+   "skills": 1,
+   "added": "2026-12-14",
+   "description": "Pre-launch audit skill for Claude Code, Codex and Antigravity. Checks your website against 776 production-readiness checks, fixes what you approve, and gives a GO / NO-GO verdict with a launch plan.",
+   "stars": 1,
+   "github_checked": "2026-12-14"
+  },
   "dev-workflow/magpie": {
    "category": "dev-workflow",
    "repo": "magpie",
@@ -11985,6 +11998,18 @@
    "hub_path": "skills/dev-workflow/i-have-adhd/i-have-adhd",
    "added": "2026-11-29",
    "bytes": 9769
+  },
+  {
+   "name": "launch-ready",
+   "description": "Audits a website or web app before it goes live, then fixes the problems the user approves. It first works out what the project is, then checks everything that should be right before deploying, from critical to small (security, secrets, logins and permissions, data and backups, APIs and integrations, every page and button, mobile, accessibility, performance, SEO, favicon and social previews, hosting, DNS, HTTPS, legal pages, monitoring and rollback), in a fixed order, and ends with a GO / NO-GO verdict and a launch plan. Use when the user asks whether a site is ready to launch, deploy or go live, asks for a production, pre-launch, pre-deploy or launch-readiness audit or checklist, asks to check a site before release, or asks to verify a site after deploying.",
+   "source": "dev-workflow/launch-ready",
+   "upstream_path": "skills/launch-ready",
+   "status": "mirrored",
+   "reason": "",
+   "license": "MIT",
+   "hub_path": "skills/dev-workflow/launch-ready/launch-ready",
+   "added": "2026-12-14",
+   "bytes": 194268
   },
   {
    "name": "ask-matt",

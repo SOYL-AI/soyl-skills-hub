@@ -2,7 +2,7 @@
 
 Planning, testing, debugging, code review, memory and shipping.
 
-569 skills here and 15 linked to their source, from 41 projects. [All categories](../CATALOG.md)
+570 skills here and 15 linked to their source, from 42 projects. [All categories](../CATALOG.md)
 
 **To install a skill**, open it, copy the address from your browser and run `npx skills add <that address> -g -a claude-code`. More ways in [How to install](../README.md#install-a-skill). Skills marked ↗ live in their own repos: install them from there.
 
@@ -611,6 +611,16 @@ A skill to stop your coding agent from burying the answer. ADHD-friendly output.
 | Skill | What it does |
 |---|---|
 | [i-have-adhd](../skills/dev-workflow/i-have-adhd/i-have-adhd/) | Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, give specific time estimates, make… |
+
+## launch-ready
+
+[Ansh-Vortex/launch-ready](https://github.com/Ansh-Vortex/launch-ready) · MIT · ★ 1 · 1 here
+
+Pre-launch audit skill for Claude Code, Codex and Antigravity. Checks your website against 776 production-readiness checks, fixes what you approve, and gives a GO / NO-GO verdict with a launch plan.
+
+| Skill | What it does |
+|---|---|
+| [launch-ready](../skills/dev-workflow/launch-ready/launch-ready/) | Audits a website or web app before it goes live, then fixes the problems the user approves. It first works out what the project is, then checks everything that should be… |
 
 ## phone-harness
 

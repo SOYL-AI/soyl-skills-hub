@@ -1,6 +1,6 @@
 # Catalog
 
-2353 skills you can install from this repo, and 1012 more listed with a link to their source, from 193 projects. Updated 2026-12-14.
+2354 skills you can install from this repo, and 1012 more listed with a link to their source, from 194 projects. Updated 2026-12-14.
 
 | Category | Here | Linked | What's in it |
 |---|---:|---:|---|
@@ -11,7 +11,7 @@
 | [UI components](catalog/ui-components.md) | 31 | 8 | Component libraries, icons and interface kits. |
 | [Marketing and growth](catalog/marketing-and-growth.md) | 293 | 17 | Copy, SEO, ads, launches, email, social media and sales. |
 | [Research and scraping](catalog/research-and-scraping.md) | 129 | 8 | Web and paper research, notebooks, scraping and second brains. |
-| [Developer workflow](catalog/dev-workflow.md) | 569 | 15 | Planning, testing, debugging, code review, memory and shipping. |
+| [Developer workflow](catalog/dev-workflow.md) | 570 | 15 | Planning, testing, debugging, code review, memory and shipping. |
 | [AI platforms](catalog/ai-platforms.md) | 239 | 35 | Skills that ship with agent frameworks, RAG systems and model tooling. |
 | [Learning](catalog/learning.md) | 6 | 1 | Skills from courses and tutorials on agents and AI. |
 | [Sound](catalog/sound-effects.md) | 13 | 2 | Sound effects and interface audio. |
@@ -28,6 +28,7 @@
 
 | Skill | Category | Added |
 |---|---|---|
+| [launch-ready](skills/dev-workflow/launch-ready/launch-ready/) | Developer workflow | 2026-12-14 |
 | [voicestudio-maintainer](skills/video-and-motion/VoiceStudio/voicestudio-maintainer/) | Video and motion | 2026-12-12 |
 | [voicestudio](skills/video-and-motion/VoiceStudio/voicestudio/) | Video and motion | 2026-12-12 |
 | [vite](skills/video-and-motion/VoiceStudio/vite/) | Video and motion | 2026-12-12 |
@@ -67,7 +68,6 @@
 | [local-app](skills/design-skills/doop/local-app/) | Design | 2026-12-12 |
 | [doop-design](skills/design-skills/doop/doop-design/) | Design | 2026-12-12 |
 | [vex-vector-art ↗](https://github.com/uilianks/vex) | Creative coding | 2026-12-12 |
-| [sculta ↗](https://github.com/wrong-nebula/sculta) | Creative coding | 2026-12-12 |
 
 ## More
 
