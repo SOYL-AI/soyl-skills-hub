@@ -2,7 +2,7 @@
 
 Skills that ship with agent frameworks, RAG systems and model tooling.
 
-188 skills here and 35 linked to their source, from 13 projects. [All categories](../CATALOG.md)
+239 skills here and 35 linked to their source, from 15 projects. [All categories](../CATALOG.md)
 
 **To install a skill**, open it, copy the address from your browser and run `npx skills add <that address> -g -a claude-code`. More ways in [How to install](../README.md#install-a-skill). Skills marked ↗ live in their own repos: install them from there.
 
@@ -62,6 +62,50 @@ JiuwenSwarm is an intelligent AI Agent built on openJiuwen. It extends the power
 | [swarmskill-creator](../skills/ai-platforms/jiuwenswarm/swarmskill-creator/) | Creates, converts, or modifies Swarm Skills — the multi-role (多角色团队) extension of the Skills standard, optionally with an executable SwarmFlow orchestration script. Use… |
 | [wan-reference-video](../skills/ai-platforms/jiuwenswarm/wan-reference-video/) | Best practices for Alibaba Wan reference-to-video (R2V) prompts and reference_images attach order. Use when authoring Design clip prompts, binding character1… / Scene N… |
 | [xlsx](../skills/ai-platforms/jiuwenswarm/xlsx/) | Open, create, read, analyze, edit, repair, or validate spreadsheet files (.xlsx, .xlsm, .xltx, .csv, .tsv) with zero format loss, with first-class support for Chinese /… |
+
+## nod
+
+[n8n-io/nod](https://github.com/n8n-io/nod) · Apache-2.0 · ★ 7.5k · 35 here
+
+Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
+
+| Skill | What it does |
+|---|---|
+| [artifacts](../skills/ai-platforms/nod/artifacts/) | — |
+| [business-finance](../skills/ai-platforms/nod/business-finance/) | Prepare invoices, reconcile receipts and payments, and review business spending or financial reports. Use for accounts payable, receivables, expense packs and accounting… |
+| [calendar](../skills/ai-platforms/nod/calendar/) | Plan a day, find shared free time, create or change meetings, and fix calendar conflicts. Use for invitations, recurring events and scheduling across time zones. Use… |
+| [clay-avatars](../skills/ai-platforms/nod/clay-avatars/) | Keep Nod's 3D Clay avatars light and crash-free while changing them. Use before and after any change to src/web/lib/clay (shader, characters, accessories, colours, rig… |
+| [connected-apps](../skills/ai-platforms/nod/connected-apps/) | — |
+| [create-nod-app](../skills/ai-platforms/nod/create-nod-app/) | Create or update a Nod app folder, its required synthetic contract fixture, and its public docs listing. Use for community or partner app contributions in the Nod… |
+| [customer-support](../skills/ai-platforms/nod/customer-support/) | Sort support requests, investigate account or order issues and prepare accurate customer replies. Use for tickets, service deadlines, refunds, escalation and support… |
+| [data-and-spreadsheets](../skills/ai-platforms/nod/data-and-spreadsheets/) | Clean tables, reconcile exports, analyze data and create reliable spreadsheets or import files. Use for CSV, XLSX, reports, charts and data transfers. Use… |
+| [documents-and-forms](../skills/ai-platforms/nod/documents-and-forms/) | Prepare and edit documents, fill administrative forms and extract obligations from contracts. Use for PDFs, Word files, applications and government paperwork. Use… |
+| [ecommerce-operations](../skills/ai-platforms/nod/ecommerce-operations/) | Maintain seller catalogs, inventory, orders and marketplace listings. Use for product publication, stock synchronization, fulfilment exceptions and store reports. Use… |
+| [events-and-leisure](../skills/ai-platforms/nod/events-and-leisure/) | Find and plan restaurants, tickets, activities, sports, streaming choices and group outings. Use for reservations, local events and leisure plans. Use travel for… |
+| [family-admin](../skills/ai-platforms/nod/family-admin/) | Turn school messages, household plans and family commitments into checked actions. Use for homework, permission slips, activity schedules, shared chores and family… |
+| [feature-video](../skills/ai-platforms/nod/feature-video/) | Make a short square video of a Nod feature or release with real frontend captures, made-up data, and synthesized music. Use for a requested feature demo or when… |
+| [files-and-knowledge](../skills/ai-platforms/nod/files-and-knowledge/) | Find files, organize a document collection and turn verified notes into a useful knowledge record. Use for Drive searches, duplicate files, meeting notes and… |
+| [food-and-groceries](../skills/ai-platforms/nod/food-and-groceries/) | Plan meals, use pantry stock, build grocery lists and prepare food orders. Use for household portions, food constraints, store coupons and grocery substitutions. Use… |
+| [health-admin](../skills/ai-platforms/nod/health-admin/) | Find care providers, compare appointment access, prepare intake forms and organize visit records. Use for healthcare administration and insurance-network checks. This… |
+| [hiring-and-career](../skills/ai-platforms/nod/hiring-and-career/) | Find jobs, prepare applications and interviews, and organize a hiring process. Use for role matches, resumes, candidate coordination, application tracking and… |
+| [home-services](../skills/ai-platforms/nod/home-services/) | Find and compare repair, cleaning, moving, vehicle and household service providers. Use for local quotes, repair appointments, maintenance and vendor follow-up. Use… |
+| [inbox](../skills/ai-platforms/nod/inbox/) | Find important email, sort threads, prepare replies and clean a mailbox. Use for missed commitments, email follow-ups, labels and spam checks. Use… |
+| [learning-and-study](../skills/ai-platforms/nod/learning-and-study/) | Run practice sessions, prepare a study plan and track learning from actual answers. Use for languages, exam preparation, flashcards and skill practice. Use research for… |
+| [n8n](../skills/ai-platforms/nod/n8n/) | Use only when the user names n8n, or continues work on an n8n workflow or Agent already in this conversation, and wants something in their connected n8n, such as… |
+| [nod](../skills/ai-platforms/nod/nod/) | Greetings, chat tests, ideas and tours, and anything about Nod itself - how it works, its docs, settings, standing rules, schedules, models, limits, usage, prepared… |
+| [personal-finance](../skills/ai-platforms/nod/personal-finance/) | Organize personal expenses, compare household insurance and savings options, and check bills or gift-card records. Use for budget analysis and financial administration… |
+| [privacy-and-accounts](../skills/ai-platforms/nod/privacy-and-accounts/) | Review account access, prepare data-removal requests and close or export online accounts. Use for privacy settings, data brokers, access audits and account cleanup. Use… |
+| [project-operations](../skills/ai-platforms/nod/project-operations/) | Turn project sources into checked tasks, status reports and delivery plans. Use for meeting actions, issue routing, risks, onboarding checklists and project follow-up. |
+| [research](../skills/ai-platforms/nod/research/) | Research current facts, compare options and find a useful shortlist with verified sources. Use for searches, recommendations and decisions with several constraints. |
+| [sales-and-crm](../skills/ai-platforms/nod/sales-and-crm/) | Research accounts, prepare outreach, maintain CRM records and review a sales pipeline. Use for lead capture, qualification, meeting preparation, enrichment and renewal… |
+| [schedules-and-watches](../skills/ai-platforms/nod/schedules-and-watches/) | — |
+| [shopping](../skills/ai-platforms/nod/shopping/) | Find, compare, reorder, buy or return physical goods. Use for product choices, gifts, stock checks and shopping baskets. Use food-and-groceries for meal-based orders and… |
+| [software-and-websites](../skills/ai-platforms/nod/software-and-websites/) | Build or repair software, scripts and websites in the sandbox. Use for prototypes, bug diagnosis, small integrations and source changes. Use data-and-spreadsheets for… |
+| [subscriptions-and-bills](../skills/ai-platforms/nod/subscriptions-and-bills/) | Find recurring charges, compare service plans, cancel subscriptions and prepare bill disputes. Use for renewals, free trials, unused services and utility savings. Use… |
+| [travel](../skills/ai-platforms/nod/travel/) | Compare flights, hotels and transport; prepare trips; manage existing reservations and travel claims. Use for itineraries, award travel, check-in and fare watches. Use… |
+| [video-links](../skills/ai-platforms/nod/video-links/) | — |
+| [visual-replies](../skills/ai-platforms/nod/visual-replies/) | Present lists, day plans, facts, comparisons, images, seat plans, diagrams and apps to connect directly in chat. Use for inbox and task digests, flight options, places… |
+| [writing-and-content](../skills/ai-platforms/nod/writing-and-content/) | Write or revise messages, essays, newsletters and reusable content in the user's voice. Use for content plans, transcript reuse and publication preparation. Use inbox… |
 
 ## deepseek-harness
 
@@ -223,6 +267,31 @@ Coolest app to use agents. A local, multi provider and open source grok bot alte
 | [today](../skills/ai-platforms/munder-difflin/today/) | Resolve "today" to a concrete ISO date range relative to your run time — today. Returns inclusive civil dates plus exact UTC instants so you have temporal context… |
 | [yesterday](../skills/ai-platforms/munder-difflin/yesterday/) | Resolve "yesterday" to a concrete ISO date range relative to your run time — yesterday. Returns inclusive civil dates plus exact UTC instants so you have temporal… |
 | [ian-xiaohei-illustrations ↗](https://github.com/HarnessMD/munder-difflin/tree/main/.claude/skills/ian-xiaohei-illustrations) | 生成 Ian 风格的中文正文配图。用于用户要求为中文文章、帖子、博客、Notion 文档、工作流文档、方法论、流程、结构、状态、隐喻或观点生成“怪诞”“小黑”“手绘”“正文配图”“文章插图”“配图建议”“shot list”“去标题/改图”等任务；默认使用小黑 IP、纯白手绘、少量红橙蓝批注、简洁清爽但天马行空的视觉风格。 *(Too big to copy here (14 MB): install it from the source.)* |
+
+## TradingAgents
+
+[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) · Apache-2.0 · ★ 126.2k · 16 here
+
+TradingAgents: Towards Agentic Finance Research
+
+| Skill | What it does |
+|---|---|
+| [company-snapshot](../skills/ai-platforms/TradingAgents/company-snapshot/) | A quick picture of one stock: what the company is, its price and recent move, valuation, the analysts' view, the next earnings date and the latest news. Use it when the… |
+| [dcf-valuation](../skills/ai-platforms/TradingAgents/dcf-valuation/) | An intrinsic value for a company from a discounted cash flow, with every assumption stated and a sensitivity grid. Use it when the user asks what a company is worth… |
+| [earnings-preview](../skills/ai-platforms/TradingAgents/earnings-preview/) | What a company's next earnings report needs to show: the date, the consensus for EPS and revenue, the recent trend of results, how the stock has moved into the report… |
+| [earnings-review](../skills/ai-platforms/TradingAgents/earnings-review/) | What a company's latest filed quarter showed: results against the year before, margins and cash flow, and what management said drove them. Use it when the user asks how… |
+| [filing-review](../skills/ai-platforms/TradingAgents/filing-review/) | What a company's latest 10-K or 10-Q says in its risk factors and management discussion, and what changed from the filing a year before. Use it when the user asks about… |
+| [full-analysis](../skills/ai-platforms/TradingAgents/full-analysis/) | A full research analysis of one company: its business and results, valuation, how its stock has traded, the macro backdrop, the risks and the range of outcomes, weighed… |
+| [macro-outlook](../skills/ai-platforms/TradingAgents/macro-outlook/) | The state of the US economy and the markets' macro picture: growth, labor, inflation, policy rates and expectations, the yield curve, credit and volatility. Use it when… |
+| [market-brief](../skills/ai-platforms/TradingAgents/market-brief/) | What moved markets in the latest session and why: indices, sectors, the biggest movers, rates, commodities and crypto, with the news behind the moves. Use it when the… |
+| [performance-comparison](../skills/ai-platforms/TradingAgents/performance-comparison/) | Two to five instruments side by side: returns over several windows, volatility, drawdowns, risk-adjusted return, beta against the market, and, for companies… |
+| [portfolio-review](../skills/ai-platforms/TradingAgents/portfolio-review/) | How a set of holdings behaves together: weights and concentration, correlation, combined volatility, drawdown and tail risk, each holding's share of the risk, and beta… |
+| [relative-valuation](../skills/ai-platforms/TradingAgents/relative-valuation/) | How a company is valued against its peers on multiples (P/E, forward P/E, PEG, price to book, price to sales), and what its value would be at the peers' median. Use it… |
+| [risk-assessment](../skills/ai-platforms/TradingAgents/risk-assessment/) | The risks of holding one stock or other instrument: price risk (volatility, drawdowns, VaR, risk-adjusted return, beta against the market), balance-sheet health, and the… |
+| [scenario-analysis](../skills/ai-platforms/TradingAgents/scenario-analysis/) | Bull, base and bear cases for a company or a position, each with the drivers that make it, the value or move it implies, and what would show it is unfolding. Use it when… |
+| [sector-review](../skills/ai-platforms/TradingAgents/sector-review/) | One sector over a window: its performance against the market, where it stands in the sector rotation, its leading and lagging companies on fundamentals, and the spread… |
+| [technical-analysis](../skills/ai-platforms/TradingAgents/technical-analysis/) | One instrument's trend, momentum, volatility and price levels from its technical indicators and price history, read as evidence about price behavior rather than as… |
+| [thesis-review](../skills/ai-platforms/TradingAgents/thesis-review/) | A structured challenge to a view before it is acted on: a devil's advocate case against it, a pre-mortem, a check of how the view differs from consensus, and the risks… |
 
 ## langflow
 

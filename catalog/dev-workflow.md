@@ -2,7 +2,7 @@
 
 Planning, testing, debugging, code review, memory and shipping.
 
-568 skills here and 15 linked to their source, from 40 projects. [All categories](../CATALOG.md)
+569 skills here and 15 linked to their source, from 41 projects. [All categories](../CATALOG.md)
 
 **To install a skill**, open it, copy the address from your browser and run `npx skills add <that address> -g -a claude-code`. More ways in [How to install](../README.md#install-a-skill). Skills marked ↗ live in their own repos: install them from there.
 
@@ -571,6 +571,16 @@ A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Kar
 | Skill | What it does |
 |---|---|
 | [karpathy-guidelines](../skills/dev-workflow/andrej-karpathy-skills/karpathy-guidelines/) | Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface… |
+
+## ax
+
+[google/ax](https://github.com/google/ax) · Apache-2.0 · ★ 15.3k · 1 here
+
+Agent Executor (AX) is Google's open agentic orchestration runtime
+
+| Skill | What it does |
+|---|---|
+| [substrate](../skills/dev-workflow/ax/substrate/) | How AX depends on Agent Substrate (modules, address contract, mocks, version bumps, E2E pin). Load when touching internal/substrate, bumping Substrate, or triaging make… |
 
 ## claude-code-owasp
 
